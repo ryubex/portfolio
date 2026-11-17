@@ -12,7 +12,7 @@ const AvailabilityBadge = () => {
         gap: 1,
         px: 1.75,
         py: 0.75,
-        bgcolor: "#F3F0F4",
+        bgcolor: "#F1EDF1",
         borderRadius: "999px",
         width: "fit-content",
       }}
@@ -30,10 +30,10 @@ const AvailabilityBadge = () => {
       <Typography
         sx={{
           fontSize: 14,
-          fontFamily: 'var(--font-mono)',
+          fontFamily: 'var(--font-sub)',
           color: "#45404A",
           whiteSpace: "nowrap",
-          letterSpacing: "-0.05em"
+          letterSpacing: "0.1em"
         }}
       >
         {IS_AVAILABLE ? "Available for work" : "Not available"}

@@ -20,7 +20,7 @@ function HomePage() {
                 alignItems: 'center',
                 position: 'relative',
                 overflow: 'hidden',
-                bgcolor: '#FAF9FD',
+                bgcolor: '#FBF9FD',
 
                 // Blue Background Glow
 

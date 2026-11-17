@@ -40,7 +40,7 @@ function ResponsiveAppBar() {
     <AppBar 
         position="sticky"
         sx={{
-            backgroundColor: '#FAF9FD',
+            backgroundColor: '#FBF9FD',
             boxShadow: 'none'
         }}
     >

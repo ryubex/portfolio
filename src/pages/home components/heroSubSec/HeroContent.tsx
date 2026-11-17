@@ -46,22 +46,22 @@ function HeroContent() {
                         px: 2,
                         py: 1,
                         mb: 2,
-                        bgcolor: "#F3EFF3",
+                        bgcolor: "#F1EDF1",
                         borderRadius: "999px",
                         width: "fit-content",
                         fontSize: 15,
-                        fontFamily: 'var(--font-mono)',
+                        fontFamily: 'var(--font-sub)',
                         color: "#45404A",
                         whiteSpace: "nowrap",
-                        letterSpacing: "-0.05em"
+                        letterSpacing: "0.1em"
                     }}
                 />
 
                 {/* Course */}
                 <Typography
                     sx={{
-                        color: '#3B82F6',
-                        fontFamily: 'var(--font-mono)',
+                        color: '#005AC2',
+                        fontFamily: 'var(--font-sub)',
                         fontSize: '14px',
                         fontWeight: 600,
                         letterSpacing: '0.5px',
@@ -136,7 +136,7 @@ function HeroContent() {
                         endIcon= {<ArrowForwardIcon />}
                         sx={{
                             bgcolor: '#303033',
-                            color: 'FFFFFF',
+                            color: 'FFFFFE',
                             px: 3,
                             py: 1.6,
                             borderRadius: '12px',
@@ -158,7 +158,7 @@ function HeroContent() {
                         variant= "contained"
                         startIcon={<MailOutlineIcon />}
                         sx={{
-                            bgcolor: '#FFFFFF',
+                            bgcolor: '#FFFFFE',
                             color: '#1B1B1E',
                             px: 3,
                             py: 1.6,
@@ -171,7 +171,7 @@ function HeroContent() {
                             '&:hover': {
                                 bgcolor: '#F2F2F5',
                                 boxShadow: '0 2px 5px rgba(0,0,0,0.08)'
-                            },
+                            }
                         }}
                     >
                         Get In Touch
