@@ -6,23 +6,50 @@ function Technologies() {
             component= 'section'
             sx={{
                 width: '100%',
-                minHeight: 'calc(100vh - 80px)',
+                minHeight: {
+                    xs: 'auto',
+                    md: 'auto'
+                },
                 display: 'flex',
-                alignItems: 'center',
+                alignItems: {
+                    xs: 'center',
+                    md: "flex-start"
+                },
                 justifyContent: 'center',
                 px: {
                     xs: 3,
                     sm: 5,
                     md: 8
                 },
-                py: {
-                    xs: 6,
+                pt: {
+                    xs: 4,
                     md: 8
                 },
-                bgcolor: '#F3F0F4'
+                pb: {
+                    xs: 5,
+                    md: 8
+                }
             }}
         >
 
+            <Box
+                sx={{
+                    width: '100%',
+                    maxWidth: '1400px',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: {
+                        xs: 5,
+                        md: 4,
+                        lg: 6
+                    },
+                    bgcolor: '#F6F3F7'
+                }}
+            >
+
+
+
+            </Box>
         </Box>
     )
 }
