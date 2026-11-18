@@ -111,10 +111,10 @@ function HeroContent() {
                 <Typography
                     sx={{
                         fontFamily: 'var(--font-body)',
-                        fontSize: '18px',
-                        lineHeight: 1.7,
+                        fontSize: '20px',
+                        lineHeight: 1.5,
                         color: '#47464A',
-                        maxWidth: '580px',
+                        maxWidth: '650px',
                         mb: 2.5
                     }}
                 >
