@@ -1,22 +1,19 @@
+
 import { Box, Button, Typography } from "@mui/material";
+
+import ProjectCard from "../../components/ProjectCard";
+import { projects } from "../../data/projects";
 
 function Featured() {
     return (
-        
         <Box
-            component= 'section'
+            component="section"
             sx={{
-                width: '100%',
-                minHeight: {
-                    xs: 'auto',
-                    md: 'auto'
-                },
-                display: 'flex',
-                alignItems: {
-                    xs: 'center',
-                    md: "flex-start"
-                },
-                justifyContent: 'center',
+                width: "100%",
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                justifyContent: "center",
                 px: {
                     xs: 3,
                     sm: 5,
@@ -35,31 +32,31 @@ function Featured() {
 
             <Box
                 sx={{
-                    width: '100%',
-                    maxWidth: '1400px',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'stretch',
-                    gap: '3',
-                    borderRadius: '16px',
-                    py: 4,
+                    width: "100%",
+                    maxWidth: "1400px",
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "stretch",
+                    gap: 3,
+                    borderRadius: "16px",
+                    py: 4
                 }}
             >
 
-                {/* Featured Projects Header */} 
+                {/* Featured Projects Header */}
                 <Typography
-                    component= 'h2'
+                    component="h2"
                     sx={{
-                        fontFamily: 'var(--font-heading)',
+                        fontFamily: "var(--font-heading)",
                         fontSize: {
-                            xs: '32px',
-                            sm: '38px',
-                            md: '44px'
+                            xs: "32px",
+                            sm: "38px",
+                            md: "44px"
                         },
                         fontWeight: 700,
                         lineHeight: 1.1,
-                        letterSpacing: '-1.5px',
-                        color: '#1B1B1E',
+                        letterSpacing: "-1.5px",
+                        color: "#1B1B1E",
                         mb: 1
                     }}
                 >
@@ -68,42 +65,62 @@ function Featured() {
 
                 <Box
                     sx={{
-                        display: 'flex',
-                        justifyContent: 'space-between',
-                        alignItems: 'flex-end',
+                        display: "flex",
+                        justifyContent: "space-between",
+                        alignItems: "flex-end",
                         gap: 2,
-                        height: '100%'
+                        flexWrap: "wrap"
                     }}
                 >
                     <Typography
                         sx={{
-                            fontFamily: 'var(--font-body)',
-                            fontSize: '18px',
+                            fontFamily: "var(--font-body)",
+                            fontSize: "18px",
                             lineHeight: 1.7,
-                            color: '#47464A',
-                            maxWidth: '630px'
+                            color: "#47464A",
+                            maxWidth: "630px"
                         }}
                     >
-                        Deep dive into real-world applications featuring responsive layouts,
-                        cart state machines, and real-time movie API queries.
+                        Deep dive into real-world applications featuring
+                        responsive layouts, cart state machines, and
+                        real-time movie API queries.
                     </Typography>
 
                     <Button
                         sx={{
                             flexShrink: 0,
-                            whiteSpace: 'nowrap',
+                            whiteSpace: "nowrap",
                             mb: 0.5,
-                            color: '#005AC2'
+                            color: "#005AC2"
                         }}
                     >
                         Explore all projects →
                     </Button>
                 </Box>
+
+                {/* Project Cards Grid */}
+                <Box
+                    sx={{
+                        display: "grid",
+                        gridTemplateColumns: {
+                            xs: "1fr",
+                            md: "repeat(2, 1fr)"
+                        },
+                        gap: 3,
+                        mt: 2
+                    }}
+                >
+                    {projects.map((project) => (
+                        <ProjectCard
+                            key={project.id}
+                            {...project}
+                        />
+                    ))}
+                </Box>
+
             </Box>
         </Box>
-
-        
-    )
+    );
 }
 
-export default Featured
+export default Featured;
