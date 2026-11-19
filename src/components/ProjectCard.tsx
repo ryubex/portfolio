@@ -1,14 +1,8 @@
 import { Box, Button, Typography } from "@mui/material";
 
-interface ProjectCardProps {
-    title: string;
-    year: string;
-    description: string;
-    image: string;
-    tags: string[];
-    liveDemo: string;
-    github: string;
-}
+import type { Project } from "../data/projects";
+
+
 
 function ProjectCard({
     title,
@@ -18,7 +12,7 @@ function ProjectCard({
     tags,
     liveDemo,
     github
-}: ProjectCardProps) {
+}: Project) {
 
     return (
         <Box
@@ -31,7 +25,7 @@ function ProjectCard({
                 border: '1px solid #EEEAF0',
                 height: '100%',
                 transition: 'transform 0.3s ease',
-                '&:hover': {
+                '&:hover': {    
                     transform: 'translateY(-5px)'
                 }
             }}
@@ -75,7 +69,7 @@ function ProjectCard({
                             fontFamily: 'var(--font-heading)',
                             fontSize: '26px',
                             fontWeight: 600,
-                            color: '1B1B1E'
+                            color: '#1B1B1E'
                         }}
                     >
                         {title}
@@ -159,7 +153,10 @@ function ProjectCard({
                         sx={{
                             backgroundColor: "#F0EDF2",
                             color: "#1B1B1E",
-                            textTransform: "none"
+                            textTransform: "none",
+                            '&:hover': {
+                                backgroundColor: '#E5E0E9'
+                            }
                         }}
                     >
                         &lt;&gt; GitHub    
