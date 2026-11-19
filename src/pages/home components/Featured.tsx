@@ -44,58 +44,63 @@ function Featured() {
             >
 
                 {/* Featured Projects Header */}
-                <Typography
-                    component="h2"
-                    sx={{
-                        fontFamily: "var(--font-heading)",
-                        fontSize: {
-                            xs: "32px",
-                            sm: "38px",
-                            md: "44px"
-                        },
-                        fontWeight: 700,
-                        lineHeight: 1.1,
-                        letterSpacing: "-1.5px",
-                        color: "#1B1B1E",
-                        mb: 1
-                    }}
-                >
-                    Featured Projects
-                </Typography>
-
                 <Box
                     sx={{
-                        display: "flex",
-                        justifyContent: "space-between",
-                        alignItems: "flex-end",
-                        gap: 2,
-                        flexWrap: "wrap"
+                        gap: 0
                     }}
                 >
                     <Typography
+                        component="h2"
                         sx={{
-                            fontFamily: "var(--font-body)",
-                            fontSize: "18px",
-                            lineHeight: 1.7,
-                            color: "#47464A",
-                            maxWidth: "630px"
+                            fontFamily: "var(--font-heading)",
+                            fontSize: {
+                                xs: "32px",
+                                sm: "38px",
+                                md: "44px"
+                            },
+                            fontWeight: 600,
+                            lineHeight: 1.1,
+                            letterSpacing: "-1.5px",
+                            color: "#1B1B1E",
                         }}
                     >
-                        Deep dive into real-world applications featuring
-                        responsive layouts, cart state machines, and
-                        real-time movie API queries.
+                        Featured Projects
                     </Typography>
 
-                    <Button
+                    <Box
                         sx={{
-                            flexShrink: 0,
-                            whiteSpace: "nowrap",
-                            mb: 0.5,
-                            color: "#005AC2"
+                            display: "flex",
+                            justifyContent: "space-between",
+                            alignItems: "flex-end",
+                            gap: 2,
+                            flexWrap: "wrap"
                         }}
                     >
-                        Explore all projects →
-                    </Button>
+                        <Typography
+                            sx={{
+                                fontFamily: "var(--font-body)",
+                                fontSize: "18px",
+                                lineHeight: 1.7,
+                                color: "#47464A",
+                                maxWidth: "630px"
+                            }}
+                        >
+                            Deep dive into real-world applications featuring
+                            responsive layouts, cart state machines, and
+                            real-time movie API queries.
+                        </Typography>
+
+                        <Button
+                            sx={{
+                                flexShrink: 0,
+                                whiteSpace: "nowrap",
+                                mb: 0.5,
+                                color: "#005AC2"
+                            }}
+                        >
+                            Explore all projects →
+                        </Button>
+                    </Box>
                 </Box>
 
                 {/* Project Cards Grid */}

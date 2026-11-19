@@ -3,6 +3,7 @@ import { Box } from "@mui/material"
 import HeroSection from "./home components/HeroSection"
 import Technologies from "./home components/Technologies"
 import Featured from "./home components/Featured"
+import Philosophy from "./home components/Philosophy"
 
 
 
@@ -69,6 +70,9 @@ function HomePage() {
 
             {/* Third Section/Featured Projects */}
             <Featured />
+
+            {/* Fourth Section/Engineering Philosophy */}
+            <Philosophy />
         </Box>
     )
 }

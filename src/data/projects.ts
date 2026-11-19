@@ -20,7 +20,7 @@ export const projects: Project[] = [
             `PC hardware e-commerce store with an interactive cart checkout drawer, 
             dynamic hardware spec filters, item count tracking, and persistent order totals.`,
         image: "",
-        tags: ['React', 'TailwindCSS', 'Cart State'],
+        tags: ['React', 'TailwindCSS', 'Cart State', 'FakeStore API'],
         liveDemo: 'pixelparts.netlify.app',
         github: 'https://github.com/ryubex/pixel-parts'
     },
