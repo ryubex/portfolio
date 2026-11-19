@@ -24,8 +24,8 @@ function Featured() {
                     md: 6
                 },
                 pb: {
-                    xs: 5,
-                    md: 8
+                    xs: 3,
+                    md: 6
                 }
             }}
         >
