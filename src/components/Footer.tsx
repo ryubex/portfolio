@@ -1,7 +1,7 @@
 
 import { MdTerminal, MdOutlineMail, MdOutlineShare } from "react-icons/md";
 
-import { Box, Typography, Stack, Button, Chip, Container } from "@mui/material";
+import { Box, Typography, Stack, Button, Chip } from "@mui/material";
 
 function Footer() {
     return (

@@ -77,11 +77,10 @@ function Technologies() {
                             sx={{
                                 color: '#005AC2',
                                 fontFamily: 'var(--font-sub)',
-                                fontSize: '14px',
-                                fontWeight: 600,
+                                fontSize: '16px',
+                                fontWeight: 550,
                                 letterSpacing: '0.6px',
                                 lineHeight: 1.2
-                                
                             }}
                         >
                             PRODUCTION TOOLING
@@ -91,6 +90,7 @@ function Technologies() {
                             sx={{
                                 fontFamily: 'var(--font-body)',
                                 fontSize: '22px',
+                                fontWeight: 550,
                                 lineHeight: 1.7,
                                 color: '#1B1B1E',
                                 maxWidth: '580px',
@@ -108,6 +108,7 @@ function Technologies() {
                         fontSize: '18px',
                         lineHeight: 1.7,
                         color: '#47464A',
+                        width: '500px',
                         maxWidth: '580px',
                         mb: 2.5
                     }} 

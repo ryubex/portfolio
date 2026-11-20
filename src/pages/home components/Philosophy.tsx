@@ -100,7 +100,7 @@ function Philosophy() {
                                         xs: '1 1 100%',
                                         sm: '1 1 calc(50% - 12px)'
                                     },
-                                    p: 3,
+                                    p: 4,
                                     backgroundColor: '#FFFFFF',
                                     border: '1px solid #E5E7EB',
                                     borderRadius: 3,
@@ -142,7 +142,11 @@ function Philosophy() {
                                 <Typography
                                     sx={{
                                         fontFamily: 'var(--font-body)',
-                                        fontSize: '16px',
+                                        fontSize: {
+                                            xs: "13px",
+                                            sm: "16px",
+                                            md: "19px"
+                                        },
                                         lineHeight: 1.5,
                                         color: '#47464A'
                                     }}

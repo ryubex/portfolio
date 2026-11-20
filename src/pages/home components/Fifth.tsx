@@ -99,7 +99,6 @@ function Fifth() {
                         gap: 1,
                         px: 2,
                         py: 1,
-                        mb: 2,
                         bgcolor: "#F1EDF1",
                         borderRadius: "999px",
                         width: "fit-content",

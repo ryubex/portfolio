@@ -50,7 +50,7 @@ function ProjectCard({
                     flexDirection: 'column',
                     flexGrow: 1,
                     p: 3,
-                    gap: 2
+                    gap: 1
                 }}
             >
 
@@ -67,8 +67,9 @@ function ProjectCard({
                         component= 'h3'
                         sx={{
                             fontFamily: 'var(--font-heading)',
-                            fontSize: '26px',
+                            fontSize: '30px',
                             fontWeight: 600,
+                            lineHeight: 1.6,
                             color: '#1B1B1E'
                         }}
                     >
@@ -77,7 +78,7 @@ function ProjectCard({
 
                     <Typography
                         sx={{
-                            fontSize: '13px',
+                            fontSize: '15px',
                             color: '#777'
                         }}
                     >
@@ -88,8 +89,9 @@ function ProjectCard({
                 {/* Description */}
                 <Typography
                     sx={{
+                        maxWidth: '550px',
                         fontFamily: 'var(--font-body)',
-                        fontSize: '17px',
+                        fontSize: '19px',
                         lineHeight: 1.6,
                         color: '#47464A'
                     }}
@@ -113,7 +115,8 @@ function ProjectCard({
                                 py: 0.5,
                                 borderRadius: '20px',
                                 backgroundColor: '#F0EDF2',
-                                fontSize: '12px',
+                                fontFamily: 'var(--font-sub)',
+                                fontSize: '16px',
                                 color: '#343139'
                             }}
                         >
@@ -139,7 +142,11 @@ function ProjectCard({
                         sx={{
                             backgroundColor: '#F0EDF2',
                             color: '#1B1B1E',
-                            textTransform: 'none'
+                            textTransform: 'none',
+                            fontSize: '16px',
+                            '&:hover': {
+                                backgroundColor: '#E5E0E9'
+                            }
                         }}
                     >
                         ◉ Live Demo
@@ -154,6 +161,7 @@ function ProjectCard({
                             backgroundColor: "#F0EDF2",
                             color: "#1B1B1E",
                             textTransform: "none",
+                            fontSize: '16px',
                             '&:hover': {
                                 backgroundColor: '#E5E0E9'
                             }

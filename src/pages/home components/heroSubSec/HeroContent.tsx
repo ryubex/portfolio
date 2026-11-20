@@ -62,9 +62,9 @@ function HeroContent() {
                     sx={{
                         color: '#005AC2',
                         fontFamily: 'var(--font-sub)',
-                        fontSize: '14px',
+                        fontSize: '16px',
                         fontWeight: 600,
-                        letterSpacing: '0.5px',
+                        letterSpacing: '0.8px',
                         mb: 1
                     }}
                 >
@@ -81,7 +81,7 @@ function HeroContent() {
                             sm: '54px',
                             md: '64px'
                         },
-                        fontWeight: 750,
+                        fontWeight: 700,
                         lineHeight: 1.05,
                         letterSpacing: '-2.5px',
                         color: '#1B1B1E',
@@ -96,9 +96,10 @@ function HeroContent() {
                     sx={{
                         fontFamily: 'var(--font-body)',
                         fontSize: {
-                            xs: '21px',
-                            md: '27px'
+                            xs: '22px',
+                            md: '28px'
                         },
+                        fontWeight: 400, 
                         lineHeight: 1.3,
                         color: '#47464A',
                         mb: 2
@@ -112,7 +113,7 @@ function HeroContent() {
                     sx={{
                         fontFamily: 'var(--font-body)',
                         fontSize: '20px',
-                        lineHeight: 1.5,
+                        lineHeight: 1.6,
                         color: '#47464A',
                         maxWidth: '650px',
                         mb: 2.5
@@ -141,7 +142,7 @@ function HeroContent() {
                             py: 1.6,
                             borderRadius: '12px',
                             fontFamily: 'var(--font-body)',
-                            fontSize: '14px',
+                            fontSize: '16px',
                             fontWeight: 600,
                             textTransform: 'none',
                             boxShadow: 'none',
@@ -164,7 +165,7 @@ function HeroContent() {
                             py: 1.6,
                             borderRadius: '12px',
                             fontFamily: 'var(--font-body)',
-                            fontSize: '14px',
+                            fontSize: '16px',
                             fontWeight: 500,
                             textTransform: 'none',
                             boxShadow: '0 2px 5px rgba(0,0,0,0.05)',
@@ -193,7 +194,7 @@ function HeroContent() {
                         />
 
                         <Typography style={{ fontSize: '14px', color: '#474646' }}>
-                            B.S Computer Engineering
+                            B.S. Computer Engineering
                         </Typography>
                     </Stack>
 

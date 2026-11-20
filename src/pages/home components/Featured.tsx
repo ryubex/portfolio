@@ -56,7 +56,7 @@ function Featured() {
                             fontSize: {
                                 xs: "32px",
                                 sm: "38px",
-                                md: "44px"
+                                md: "46px"
                             },
                             fontWeight: 600,
                             lineHeight: 1.1,
@@ -79,10 +79,10 @@ function Featured() {
                         <Typography
                             sx={{
                                 fontFamily: "var(--font-body)",
-                                fontSize: "18px",
+                                fontSize: "20px",
                                 lineHeight: 1.7,
                                 color: "#47464A",
-                                maxWidth: "630px"
+                                maxWidth: "700px"
                             }}
                         >
                             Deep dive into real-world applications featuring
