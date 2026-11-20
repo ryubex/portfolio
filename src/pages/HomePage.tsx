@@ -4,6 +4,7 @@ import HeroSection from "./home components/HeroSection"
 import Technologies from "./home components/Technologies"
 import Featured from "./home components/Featured"
 import Philosophy from "./home components/Philosophy"
+import Fifth from "./home components/Fifth"
 
 
 
@@ -73,6 +74,9 @@ function HomePage() {
 
             {/* Fourth Section/Engineering Philosophy */}
             <Philosophy />
+
+            {/* Fifth Section/Summary */}
+            <Fifth />
         </Box>
     )
 }
