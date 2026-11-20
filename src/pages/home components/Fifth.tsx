@@ -139,9 +139,13 @@ function Fifth() {
                 <Typography
                     sx={{
                         fontFamily: 'var(--font-body)',
-                        fontSize: '16px',
+                        fontSize: {
+                            xs: "16px",
+                            sm: "19px",
+                            md: "22px"
+                        },
+                        lineHeight: 1.1,
                         maxWidth: 700,
-                        lineHeight: 1.5,
                         color: '#47464A',
                         position: 'relative',
                         zIndex: 1
