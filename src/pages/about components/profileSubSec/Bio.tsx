@@ -213,11 +213,8 @@ function Bio () {
                             </Typography>
                         </Stack>
                     </Box>
-
                 </Box>
-
             </Box>
-
         </Box>
     )
 }

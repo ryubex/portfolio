@@ -3,7 +3,6 @@ import Stack from '@mui/material/Stack'
 
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward'
 import MailOutlineIcon from '@mui/icons-material/MailOutlined'
-import VerifiedIcon from '@mui/icons-material/Verified'
 import CodeIcon from '@mui/icons-material/Code'
 import { MdOutlineVerified } from "react-icons/md"
 

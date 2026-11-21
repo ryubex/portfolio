@@ -17,7 +17,7 @@ function AboutPage() {
                 alignItems: 'center',
                 position: 'relative',
                 overflow: 'hidden',
-                bgcolor: '#FBF9FC',
+                bgcolor: '#FBF9FD',
             }}
         >
 
