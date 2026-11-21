@@ -5,6 +5,7 @@ import ArrowForwardIcon from '@mui/icons-material/ArrowForward'
 import MailOutlineIcon from '@mui/icons-material/MailOutlined'
 import VerifiedIcon from '@mui/icons-material/Verified'
 import CodeIcon from '@mui/icons-material/Code'
+import { MdOutlineVerified } from "react-icons/md"
 
 function HeroContent() {
 
@@ -189,9 +190,7 @@ function HeroContent() {
 
                     <Stack direction= 'row' spacing= {0.8} sx={{ alignItems: 'center' }}>
 
-                        <VerifiedIcon
-                            sx={{ fontSize: 19, color: '#008399' }}
-                        />
+                        <MdOutlineVerified size= {19} color= '#008399'/>
 
                         <Typography style={{ fontSize: '14px', color: '#474646' }}>
                             B.S. Computer Engineering

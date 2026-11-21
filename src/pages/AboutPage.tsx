@@ -1,0 +1,42 @@
+import Profile from "./about components/Profile"
+
+import { Box } from "@mui/material"
+
+
+function AboutPage() {
+    return (
+        <Box
+            component='main'
+            sx={{
+                minHeight: {
+                    xs: "calc(100svh - 80px)",
+                    md: "calc(100vh - 80px)"
+                },
+                display: 'flex',
+                flexDirection: 'column',
+                alignItems: 'center',
+                position: 'relative',
+                overflow: 'hidden',
+                bgcolor: '#FBF9FC',
+            }}
+        >
+
+            {/* First Section/Hero Section */}
+            <Profile />
+
+            {/* Second Section/Technology Section */}
+            
+
+            {/* Third Section/Featured Projects */}
+            
+
+            {/* Fourth Section/Engineering Philosophy */}
+            
+
+            {/* Fifth Section/Summary */}
+            
+        </Box>
+    )
+}
+
+export default AboutPage

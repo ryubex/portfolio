@@ -41,7 +41,9 @@ function ResponsiveAppBar() {
         position="sticky"
         sx={{
             backgroundColor: '#FBF9FD',
-            boxShadow: 'none'
+            boxShadow: '0 2px 8px rgba(27, 27, 30, 0.04)',
+            borderBottom: '1px solid rgba(27, 27, 30, 0.06)',
+            zIndex: (theme) => theme.zIndex.appBar
         }}
     >
         <Container maxWidth="xl disableGutter#FAF9FDs">
