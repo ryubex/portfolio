@@ -19,7 +19,7 @@ function Bio () {
             <Box
                 sx={{
                     width: '100%',
-                    maxWidth: '800px'
+                    maxWidth: '1000px'
                 }}
             >
 
@@ -62,12 +62,12 @@ function Bio () {
                         fontFamily: 'var(--font-heading)',
                         fontSize: {
                             xs: '42px',
-                            sm: '54px',
-                            md: '65px'
+                            sm: '56px',
+                            md: '72px'
                         },
                         fontWeight: 630,
                         lineHeight: 1.05,
-                        letterSpacing: '-2.5px',
+                        letterSpacing: '-2.8px',
                         color: '#1B1B1E',
                         mb: 3
                     }}
@@ -85,13 +85,16 @@ function Bio () {
                 </Typography>
 
                 {/* Subtitle */}
-                <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
+                <Box sx={{ display: 'flex', flexDirection: 'column', gap: 2.5 }}>
                 
                     <Typography
                         component= 'p'
                         sx={{
                             fontFamily: 'var(--font-body)',
-                            fontSize: '20px',
+                            fontSize: {
+                                xs: '16px',
+                                md: '20px'
+                            },
                             color: '#1B1B1E'
                         }}
                     >
@@ -108,7 +111,10 @@ function Bio () {
                         component= 'p'
                         sx={{
                             fontFamily: 'var(--font-body)',
-                            fontSize: '20px',
+                            fontSize: {
+                                xs: '16px',
+                                md: '20px'
+                            },
                             color: '#47464A'
                         }}
                     >
@@ -125,7 +131,10 @@ function Bio () {
                         component= 'p'
                         sx={{
                             fontFamily: 'var(--font-body)',
-                            fontSize: '20px',
+                            fontSize: {
+                                xs: '16px',
+                                md: '20px'
+                            },
                             color: '#47464A'
                         }}
                     >
@@ -154,8 +163,8 @@ function Bio () {
                                 sx={{
                                     bgcolor: '#303033',
                                     color: 'FFFFFE',
-                                    px: 3,
-                                    py: 1.6,
+                                    px: 3.5,
+                                    py: 1.8,
                                     borderRadius: '12px',
                                     fontFamily: 'var(--font-body)',
                                     fontSize: '16px',
@@ -177,8 +186,8 @@ function Bio () {
                                 sx={{
                                     bgcolor: '#FFFFFE',
                                     color: '#1B1B1E',
-                                    px: 3,
-                                    py: 1.6,
+                                    px: 3.5,
+                                    py: 1.8,
                                     borderRadius: '12px',
                                     fontFamily: 'var(--font-body)',
                                     fontSize: '16px',

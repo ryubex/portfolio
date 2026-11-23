@@ -10,7 +10,11 @@ function ProfileCard() {
             sx={{
                 position: 'relative',
                 width: '100%',
-                height: 340,
+                height: {
+                    xs: 280,
+                    md: 380,
+                    lg: 400
+                },
                 borderRadius: 3,
                 overflow: 'hidden',
                 boxShadow: '0 8px 20px rgba(0,0,0,0.12)'
@@ -61,7 +65,10 @@ function ProfileCard() {
                 <Box>
                     <Typography
                         sx={{
-                            fontSize: 16,
+                            fontSize: {
+                                xs: 16,
+                                md: 19
+                            },
                             fontWeight: 700,
                             color: '#fff'
                         }}
@@ -71,7 +78,10 @@ function ProfileCard() {
 
                     <Typography
                         sx={{
-                            fontSize: 16,
+                            fontSize: {
+                                xs: 12,
+                                md: 14
+                            },
                             color: 'rgba(255,255,255,0.9)'
                         }}
                     >
@@ -82,13 +92,13 @@ function ProfileCard() {
                 <IconButton
                     aria-label= 'View profile'
                     sx={{
-                        width: 40,
-                        height: 40,
+                        width: 46,
+                        height: 46,
                         bgcolor: '#0866cc',
                         color: '#fff',
                         '&:hover': {
                             bgcolor: '#004da8',
-                            transform: 'translateY(3px)'
+                            transform: 'translateY(-3px)'
                         }
                     }}
                 >

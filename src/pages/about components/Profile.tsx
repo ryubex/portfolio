@@ -1,19 +1,20 @@
-import Bio from "./profileSubSec/Bio"
 
 import { Box } from "@mui/material"
 
+import Bio from "./profileSubSec/Bio"
+import ProfileCard from "./profileSubSec/ProfileCard"
+import TerminalCard from "./profileSubSec/TerminalCard"
 
 function Profile() {
-
-    return(
+    return (
         <Box
             sx={{
                 width: '100%',
                 boxShadow: 'none',
-                py: { 
-                    xs: 3, 
-                    sm: 4, 
-                    md: 5 
+                py: {
+                    xs: 3,
+                    sm: 4,
+                    md: 5
                 }
             }}
         >
@@ -22,37 +23,50 @@ function Profile() {
                     width: '100%',
                     boxSizing: 'border-box',
 
-                    // Match MUI Container horizontal gutters
                     px: {
                         xs: 2,
                         sm: 3
                     },
 
-                    display: 'flex',
-                    flexDirection: {
-                        xs: 'column',
-                        md: 'row'
+                    display: 'grid',
+
+                    gridTemplateColumns: {
+                        xs: '1fr',
+                        md: '1.7fr 0.9fr'
                     },
-                    justifyContent: 'space-between',
-                    alignItems: {
-                        xs: 'flex-start',
-                        md: 'center'
-                    },
-                    gap: {
+
+                    alignItems: 'center',
+
+                    columnGap: {
                         xs: 3,
-                        md: 2
-                    }
+                        md: 4
+                    },
+                    rowGap: 3
                 }}
             >
 
                 {/* Left Content */}
-                <Bio />
+                <Box sx={{ minWidth: 0, alignSelf: 'start' }}>
+                    <Bio />
+                </Box>
+
+                {/* Right Content */}
+                <Box
+                    sx={{
+                        minWidth: 0,
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: 2,
+                        width: '100%'
+                    }}
+                >
+                    <ProfileCard />
+                    <TerminalCard />
+                </Box>
 
             </Box>
-
         </Box>
     )
-
 }
 
 export default Profile

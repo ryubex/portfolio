@@ -7,7 +7,7 @@ function TerminalCard() {
         <Box
             sx={{
                 width: '100%',
-                p: 2,
+                p: 3,
                 borderRadius: 3,
                 bgcolor: '#2D2D30',
                 color: '#fff',
@@ -28,15 +28,15 @@ function TerminalCard() {
                 <Box
                     sx={{
                         display: 'flex',
-                        gap: 0.75
+                        gap: 1
                     }}
                 >
                     {[ "#ef4444", "#22d3ee", "#0891b2" ].map((color) => (
                         <Box
                             key= { color }
                             sx= {{
-                                width: 9,
-                                height: 9,
+                                width: 11,
+                                height: 11,
                                 borderRadius: '50%',
                                 bgcolor: color
                             }}
@@ -46,8 +46,9 @@ function TerminalCard() {
 
                 <Typography
                     sx={{
-                        fontSize: 10,
-                        color: '#ddd'
+                        fontSize: 12,
+                        color: '#ddd',
+                        fontFamily: 'var(--font-mono)'
                     }}
                 >
                     cj@devbox:~/profile
@@ -57,8 +58,8 @@ function TerminalCard() {
             {/* Terminal Body */}
             <Box
                 sx={{
-                    fontSize: 12,
-                    lineHeight: 1.8
+                    fontSize: 14,
+                    lineHeight: 1.9
                 }}
             >
 
@@ -70,7 +71,7 @@ function TerminalCard() {
 
                     <Typography
                         sx={{
-                            fontSize: 12,
+                            fontSize: 14,
                             fontFamily: 'var(--font-mono)',
                             color: '#fff'
                         }}
@@ -80,7 +81,7 @@ function TerminalCard() {
 
                     <Typography 
                         sx= {{ 
-                            fontSize: 12, fontFamily: 'var(--font-mono)' 
+                            fontSize: 14, fontFamily: 'var(--font-mono)' 
                         }}
                     >
                         christopher-john-let
@@ -91,7 +92,7 @@ function TerminalCard() {
                     
                     <Typography
                         sx={{
-                            fontSize: 12,
+                            fontSize: 14,
                             fontFamily: 'var(--font-mono)',
                             color: '#fff'
                         }}
@@ -107,8 +108,8 @@ function TerminalCard() {
                             mb: 0,
                             whiteSpace: 'pre-wrap',
                             overflowWrap: 'anywhere',
-                            fontSize: 12,
-                            lineHeight: 1.8,
+                            fontSize: 13,
+                            lineHeight: 1.9,
                             fontFamily: 'var(--font-mono)'
                         }}
                     >
