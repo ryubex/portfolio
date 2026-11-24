@@ -22,7 +22,6 @@ function Footer() {
                     width: '100%',
                     boxSizing: 'border-box',
 
-                    // Match MUI Container horizontal gutters
                     px: {
                         xs: 2,
                         sm: 3

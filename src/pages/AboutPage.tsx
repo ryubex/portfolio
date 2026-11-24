@@ -1,4 +1,5 @@
 import Profile from "./about components/Profile"
+import Experience from "./about components/Experience"
 
 import { Box } from "@mui/material"
 
@@ -25,7 +26,7 @@ function AboutPage() {
             <Profile />
 
             {/* Second Section/Technology Section */}
-            
+            <Experience />
 
             {/* Third Section/Featured Projects */}
             
