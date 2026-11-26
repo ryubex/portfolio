@@ -24,7 +24,6 @@ function Experience() {
             }}
         >
 
-            {/* Header Section */}
             <Box
                 sx={{
                     width: "100%",

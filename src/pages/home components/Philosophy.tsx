@@ -158,7 +158,6 @@ function Philosophy() {
                         )
                     })}
                 </Stack>
-  
             </Box> 
         </Box>   
     )
