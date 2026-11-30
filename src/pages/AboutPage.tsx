@@ -2,6 +2,7 @@ import Profile from "./about components/Profile"
 import Experience from "./about components/Experience"
 import Skills from "./about components/Skills"
 import Principles from "./about components/Principles"
+import Connect from "./about components/Connect"
 
 import { Box } from "@mui/material"
 
@@ -37,7 +38,7 @@ function AboutPage() {
             <Principles />
 
             {/* Fifth Section/Summary */}
-            
+            <Connect />
         </Box>
     )
 }
