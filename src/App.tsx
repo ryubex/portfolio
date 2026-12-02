@@ -1,7 +1,7 @@
 import Navbar from "./components/Navbar"
 import HomePage from "./pages/HomePage"
 import AboutPage from "./pages/AboutPage"
-import ProjectPage from "./pages/ProjectsPage"
+import ProjectsPage from "./pages/ProjectsPage"
 import Footer from "./components/Footer"
 
 function App() {
@@ -17,7 +17,7 @@ function App() {
       {/* Comment for now to create other pages 
       <AboutPage /> */}
       
-      <ProjectPage />
+      <ProjectsPage />
 
       <Footer />
     </>

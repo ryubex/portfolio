@@ -40,7 +40,7 @@ export const disciplines: Discipline[] = [
         id: 3,
         title: 'Mobile-First Adaptability',
         description: 
-            `MFluid layouts calibrated across ultrawide monitors down to
+            `Fluid layouts calibrated across ultrawide monitors down to
             compact mobile phones with zero horizontal reflow defects.`,
         icon: LuMonitorSmartphone,
         iconColor: '#4749D5',

@@ -1,6 +1,8 @@
+import ProjectLastSection from "./projects components/ProjectLastSection"
+
 import { Box } from "@mui/material"
 
-function ProjectPage() {
+function ProjectsPage() {
 
     return (
         <Box
@@ -32,9 +34,9 @@ function ProjectPage() {
             
 
             {/* Fifth Section/Summary */}
-            
+            <ProjectLastSection />
         </Box>
     )
 }
 
-export default ProjectPage
+export default ProjectsPage
