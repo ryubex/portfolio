@@ -1,5 +1,5 @@
 import { RiLayoutMasonryLine } from "react-icons/ri"
-import { MdOutlineApi, MdOutlinePsychology } from "react-icons/md"
+import { MdOutlineApi } from "react-icons/md"
 import { LuMonitorSmartphone } from "react-icons/lu"
 
 import type { IconType } from "react-icons"

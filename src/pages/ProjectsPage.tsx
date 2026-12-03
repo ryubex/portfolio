@@ -1,3 +1,4 @@
+import ProjectHeader from "./projects components/ProjectHeader"
 import ProjectLastSection from "./projects components/ProjectLastSection"
 
 import { Box } from "@mui/material"
@@ -22,7 +23,7 @@ function ProjectsPage() {
         >
 
             {/* First Section/Hero Section */}
-
+            <ProjectHeader />
 
             {/* Second Section/Technology Section */}
             
