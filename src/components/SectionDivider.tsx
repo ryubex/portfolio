@@ -1,14 +1,13 @@
-import { Divider } from "@mui/material"
+import { Box } from "@mui/material"
 
 function SectionDivider() {
-    return(
-        <Divider
+    return (
+        <Box
             sx={{
-                width: "calc(100% - 30px)",
-                maxWidth: "1200px",
-                borderColor: "rgba(15, 23, 42, 0.10)",
-                borderBottomWidth: "1px",
+                width: "100%",
+                maxWidth: "1400px",
                 mx: "auto",
+                borderTop: "1px solid rgba(15, 23, 42, 0.10)",
             }}
         />
     )

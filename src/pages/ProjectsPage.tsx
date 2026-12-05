@@ -1,5 +1,6 @@
 import ProjectHeader from "./projects components/ProjectHeader"
 import ProjectLastSection from "./projects components/ProjectLastSection"
+import SectionDivider from "../components/SectionDivider"
 
 import { Box } from "@mui/material"
 
@@ -24,6 +25,7 @@ function ProjectsPage() {
 
             {/* First Section/Hero Section */}
             <ProjectHeader />
+            <SectionDivider />
 
             {/* Second Section/Technology Section */}
             
@@ -35,6 +37,7 @@ function ProjectsPage() {
             
 
             {/* Fifth Section/Summary */}
+            <SectionDivider />
             <ProjectLastSection />
         </Box>
     )
