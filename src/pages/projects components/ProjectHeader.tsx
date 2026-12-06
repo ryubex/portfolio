@@ -42,7 +42,7 @@ function ProjectHeader() {
                     justifyContent: 'space-between',
                     gap: 2,
                     borderRadius: '16px',
-                    py: 4,
+                    pt: 4
                 }}
             >
 

@@ -1,4 +1,6 @@
 import ProjectHeader from "./projects components/ProjectHeader"
+import ProjectYearChip from "./projects components/ProjectYearChip"
+import ProjectPageTitle from "./projects components/ProjectPageTitle"
 import ProjectLastSection from "./projects components/ProjectLastSection"
 import SectionDivider from "../components/SectionDivider"
 
@@ -28,7 +30,8 @@ function ProjectsPage() {
             <SectionDivider />
 
             {/* Second Section/Technology Section */}
-            
+            <ProjectYearChip />
+            <ProjectPageTitle />
 
             {/* Third Section/Featured Projects */}
             

@@ -2,7 +2,8 @@ import { Box, Typography } from "@mui/material"
 
 function ProjectPageTitle() {
 
-    <Box
+    return (
+        <Box
             component= 'section'
             sx={{
                 width: '100%',
@@ -36,10 +37,9 @@ function ProjectPageTitle() {
                     width: '100%',
                     maxWidth: '1400px',
                     display: 'flex',
-                    flexDirection: 'row',
+                    flexDirection: 'column',
                     gap: 2,
                     borderRadius: '16px',
-                    py: 4,
                 }}
             >
 
@@ -72,7 +72,8 @@ function ProjectPageTitle() {
                             xs: '16px',
                             md: '20px'
                         },
-                        color: '#47464A'
+                        color: '#47464A',
+                        maxWidth: '65%'
                     }}
                 >
                     A delicate collection of web applications demonstrating front-end engineering,
@@ -80,6 +81,7 @@ function ProjectPageTitle() {
                 </Typography>
             </Box>
         </Box>
+    )
 }
 
 export default ProjectPageTitle

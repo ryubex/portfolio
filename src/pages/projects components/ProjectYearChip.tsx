@@ -5,9 +5,35 @@ import { Box, Typography } from "@mui/material";
 function ProjectYearChip() {
   return (
     <Box
+      component= 'section'
+      sx={{
+          width: '100%',
+          minHeight: {
+              xs: 'auto',
+              md: 'auto'
+          },
+          display: 'flex',
+          alignItems: {
+              xs: 'center',
+              md: "flex-start"
+          },
+          justifyContent: 'flex-start',
+          px: {
+              xs: 3,
+              sm: 5,
+              md: 8
+          },
+          pt: {
+              xs: 2,
+              md: 6
+          }
+      }}
+  >
+    <Box
       sx={{
         display: "inline-flex",
         alignItems: "center",
+        justifyContent: 'flex-start',
         gap: 1,
         px: 1.75,
         py: 0.75,
@@ -40,7 +66,9 @@ function ProjectYearChip() {
                 2026
             </Box>
         </Typography>
-    </Box>
+    </Box>  
+  </Box>
+    
   );
 };
 
