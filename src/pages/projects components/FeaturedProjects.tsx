@@ -10,10 +10,10 @@ import UpcomingProjectCard from "./subComponents/UpcomingProjectCard";
 
 function FeaturedProjects() {
     const [activeCategory, setActiveCategory] =
-        useState<string>("All Projects");
+        useState<string>('All Projects');
 
     const filteredProjects = projects.filter((project) => {
-        if (activeCategory === "All Projects") {
+        if (activeCategory === 'All Projects') {
             return true;
         }
 
@@ -25,26 +25,28 @@ function FeaturedProjects() {
     return (
         <Box
             sx={{
-                width: "100%",
-                maxWidth: "1306px",
-                mx: "auto",
+                width: '100%',
+                maxWidth: '1306px',
+                mx: 'auto',
                 px: { xs: 2, md: 0 },
-                py: 5,
+                py: 5
             }}
         >
             {/* Category Filters */}
             <Stack
-                direction="row"
-                spacing={1.25}
+                direction= 'row'
+                spacing= { 1.25 }
                 useFlexGap
-                flexWrap="wrap"
-                sx={{ mb: 5 }}
+                sx={{ 
+                    mb: 5,
+                    flexWrap: 'wrap' 
+                }}
             >
                 {categories.map((category) => (
                     <Chip
                         key={category}
                         label={
-                            category === "All Projects"
+                            category === 'All Projects'
                                 ? `All Projects (${projects.length})`
                                 : category
                         }
@@ -57,18 +59,18 @@ function FeaturedProjects() {
                             fontSize: 14,
                             bgcolor:
                                 activeCategory === category
-                                    ? "#303033"
-                                    : "#F0EDF2",
+                                    ? '#303033'
+                                    : '#F0EDF2',
                             color:
                                 activeCategory === category
-                                    ? "#FFFFFF"
-                                    : "#243247",
-                            "&:hover": {
+                                    ? '#FFFFFF'
+                                    : '#243247',
+                            '&:hover': {
                                 bgcolor:
                                     activeCategory === category
-                                        ? "#303033"
-                                        : "#E5E1E9",
-                            },
+                                        ? '#303033'
+                                        : '#E5E1E9'
+                            }
                         }}
                     />
                 ))}
@@ -77,13 +79,13 @@ function FeaturedProjects() {
             {/* Project Grid */}
             <Box
                 sx={{
-                    display: "grid",
+                    display: 'grid',
                     gridTemplateColumns: {
-                        xs: "1fr",
-                        md: "repeat(2, minmax(0, 1fr))",
+                        xs: '1fr',
+                        md: 'repeat(2, minmax(0, 1fr))',
                     },
                     gap: 3,
-                    alignItems: "stretch",
+                    alignItems: 'stretch'
                 }}
             >
                 {filteredProjects.map((project) => (
@@ -94,7 +96,7 @@ function FeaturedProjects() {
                 ))}
 
                 {/* Show upcoming project only on All Projects */}
-                {activeCategory === "All Projects" && (
+                {activeCategory === 'All Projects' && (
                     <UpcomingProjectCard />
                 )}
             </Box>

@@ -40,7 +40,7 @@ function ProjectCard({ project }: ProjectCardProps) {
             />
 
             {/* Project Title */}
-            <Typography variant='h5' fontWeight={600}>
+            <Typography variant='h5' sx={{ fontWeight: 600 }}>
                 {project.title}
             </Typography>
 
@@ -139,7 +139,7 @@ function ProjectCard({ project }: ProjectCardProps) {
                     variant= 'contained'
                     size= 'small'
                     endIcon= { <LaunchIcon /> }
-                    href= { project.liveUrl || undefined }
+                    href= { project.liveUrl ?? '' }
                     target= '_blank'
                     disabled= { !project.liveUrl }
                     sx={{
@@ -159,7 +159,7 @@ function ProjectCard({ project }: ProjectCardProps) {
                     variant= 'outlined'
                     size= 'small'
                     startIcon= { <CodeIcon /> }
-                    href= { project.sourceUrl || undefined }
+                    href= { project.sourceUrl ?? '' }
                     target= '_blank'
                     disabled= { !project.sourceUrl }
                     sx={{
