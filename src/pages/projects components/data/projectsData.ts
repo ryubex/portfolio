@@ -1,9 +1,17 @@
 
-export type ProjectCategory = 
-    | 'React & TypeScript'
-    | 'E-Commerce'
-    | 'API & Auth'
-    | 'Upcoming Full-Stack';
+export type ProjectCategory =
+    | "React & TypeScript"
+    | "E-Commerce"
+    | "API & Auth"
+    | "Upcoming Full-Stack";
+
+export const categories = [
+    'All Projects',
+    'React & TypeScript',
+    'E-Commerce',
+    'API & Auth',
+    'Upcoming Full-Stack'
+] as const
 
 export interface Project {
     id: number
