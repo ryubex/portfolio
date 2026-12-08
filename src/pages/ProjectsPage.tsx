@@ -3,6 +3,7 @@ import ProjectYearChip from "./projects components/ProjectYearChip"
 import ProjectPageTitle from "./projects components/ProjectPageTitle"
 import ProjectLastSection from "./projects components/ProjectLastSection"
 import SectionDivider from "../components/SectionDivider"
+import FeaturedProjects from "./projects components/FeaturedProjects"
 
 import { Box } from "@mui/material"
 
@@ -34,7 +35,7 @@ function ProjectsPage() {
             <ProjectPageTitle />
 
             {/* Third Section/Featured Projects */}
-            
+            <FeaturedProjects />
 
             {/* Fourth Section/Engineering Philosophy */}
             
