@@ -3,8 +3,6 @@ import { Box, Stack, Typography } from "@mui/material"
 import { principles } from "../../data/principle"
 
 function Principle() {
-
-
     return(
         <Box
             sx={{

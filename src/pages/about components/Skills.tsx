@@ -16,8 +16,6 @@ function Skills() {
                 gap: 10
             }}
         >
-
-            
             <Box
                 sx={{
                     width: "100%",
