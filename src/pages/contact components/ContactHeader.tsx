@@ -1,3 +1,5 @@
+import { FaRegClock } from "react-icons/fa6"
+
 import { Box, Typography, Chip } from "@mui/material"
 
 function ContactHeader() {
@@ -10,8 +12,7 @@ function ContactHeader() {
                     xs: 3,
                     sm: 4,
                     md: 5
-                },
-                gap: 10
+                }
             }}
         >
 
@@ -21,20 +22,31 @@ function ContactHeader() {
                     boxSizing: "border-box",
                     display: 'flex',
                     flexDirection: 'row',
-                    gap: 3,
+                    justifyContent: 'space-between',
                     px: {
                         xs: 2,
                         sm: 3
-                    },
+                    }
                 }}
             >
-            </Box>
-
                 {/* Left Header */}
-                <Box>
-
+                <Box
+                    sx={{
+                        width: "70%",
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: 2
+                    }}
+                >
                     {/* Chip Placement */}
-                    <Box>
+                    <Box
+                        sx={{
+                            display: 'flex',
+                            flexDirection: 'row',
+                            alignItems: 'center',
+                            gap: 1
+                        }}
+                    >
                         <Chip
                             label= "LET'S CONECT"
                             size= 'medium'
@@ -44,7 +56,7 @@ function ContactHeader() {
                                         width: 9,
                                         height: 9,
                                         borderRadius: '50%',
-                                        bgcolor: '#087985'
+                                        bgcolor: '#005AC2'
                                     }}
                                 />
                             } 
@@ -54,28 +66,58 @@ function ContactHeader() {
                                 alignItems: 'center',
                                 gap: 1,
                                 px: 2,
-                                py: 1,
-                                mb: 2,
                                 bgcolor: '#F1EDF1',
                                 borderRadius: '999px',
                                 fontSize: 15,
                                 fontFamily: 'var(--font-sub)',
-                                color: '#45404A',
+                                color: '#005AC2',
                                 whiteSpace: 'nowrap',
                                 letterSpacing: '0.1em'
                             }}
                         />
 
-                        <Typography>
+                        <Typography
+                            sx={{
+                                fontSize: 16,
+                                fontFamily: 'var(--font-sub)',
+                                color: "#45404A",
+                                letterSpacing: "0.05em"
+                            }}
+                        >
                             //INQUIRIES & COLLABORATION
                         </Typography>
                     </Box>
 
-                    <Typography>
+                    <Typography
+                        component="h2"
+                        sx={{
+                            fontFamily: "var(--font-heading)",
+                            fontSize: {
+                                xs: "32px",
+                                sm: "38px",
+                                md: "48px"
+                            },
+                            fontWeight: 600,
+                            lineHeight: 1.1,
+                            letterSpacing: "-1.5px",
+                            color: "#1B1B1E"
+                        }}
+                    >
                         Get In Touch
                     </Typography>
 
-                    <Typography>
+                    <Typography
+                        component= 'p'
+                        sx={{
+                            fontFamily: 'var(--font-body)',
+                            fontSize: {
+                                xs: '16px',
+                                md: '20px'
+                            },
+                            color: '#47464A',
+                            maxWidth: '65%'
+                        }}
+                    >
                         Whether you have an opportunity, a question, want to collaborate
                         on a front-end project, or just want to say hi —— I'd love to 
                         hear from you!
@@ -83,7 +125,12 @@ function ContactHeader() {
                 </Box>
 
                 {/* Right Header */}
-                <Box>
+                <Box
+                    sx={{
+                        display: "flex",
+                        alignSelf: 'flex-end'
+                    }}    
+                >
                     <Box
                         sx={{
                             display: "inline-flex",
@@ -96,17 +143,8 @@ function ContactHeader() {
                             borderRadius: "999px",
                             width: "fit-content",
                         }}
-                    >
-                        <Box
-                            sx={{
-                            width: 10,
-                            height: 10,
-                            borderRadius: "50%"
-                            }}
-                        />
-
-                        {/* change this to clock icon 
-                        <MdTerminal /> */}
+                    >   
+                        <FaRegClock />
         
                         <Typography
                             sx={{
@@ -117,10 +155,11 @@ function ContactHeader() {
                             letterSpacing: "0.1em"
                             }}
                         > 
-                            Response latency: &lt; 25h
+                            Response latency: &lt; 24h
                         </Typography>
                     </Box>
                 </Box>
+            </Box>
         </Box>
     )
 }
