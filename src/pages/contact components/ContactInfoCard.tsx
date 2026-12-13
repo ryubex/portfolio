@@ -1,6 +1,6 @@
 import { FaArrowUpRightFromSquare } from "react-icons/fa6"
 
-import { ReactNode } from 'react'
+import type { ReactNode } from 'react'
 import {  Box, Typography, Card, CardContent, Button, Chip } from "@mui/material"
 
 interface ContactInfoCardProps {
@@ -173,7 +173,7 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
                             fontSize: 11,
                             textTransform: 'none',
                             '&:hover': {
-                                bgcolor: '#transparent',
+                                bgcolor: 'transparent',
                                 textDecoration: 'underline'
                             }
                         }}
