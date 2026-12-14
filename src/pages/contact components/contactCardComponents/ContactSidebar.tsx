@@ -1,11 +1,11 @@
 import { Box } from '@mui/material'
 
-import ContactInfoCard from './contactCardComponents/ContactInfoCard'
-import ContactInfoPanel from './contactCardComponents/ContactInfoPanel'
+import ContactInfoCard from './ContactInfoCard'
+import ContactInfoPanel from './ContactInfoPanel'
 
 import { FaAt, FaGithub } from "react-icons/fa6"
-import { GoMail } from 'react-icons/go'
-function Sidebar() {
+
+function ContactSidebar() {
     return (
         <Box
             sx={{
@@ -50,4 +50,4 @@ function Sidebar() {
     )
 }
 
-export default Sidebar
+export default ContactSidebar
