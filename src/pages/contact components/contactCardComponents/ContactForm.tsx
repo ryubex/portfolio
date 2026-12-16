@@ -41,6 +41,38 @@ function ContactForm() {
         alert('Form submitted! This is currently prototype.')
     }
 
+    const inputStyles = {
+        '& .MuiOutlinedInput-root' : {
+            borderRadius: '12px',
+            bgcolor: '#F5F2F6',
+            fontSize: 15,
+            height: 48,
+
+            '& fieldset' : {
+                borderColor: 'transparent'
+            },
+
+            '&:hover fieldset' : {
+                borderColor: '#D9D3DF',
+            },
+
+            '&.Mui-focused fieldset' : {
+                borderColor: '#005AC2',
+                borderWidth: '1px'
+            }
+        },
+
+        '& .MuiOutlinedInput-input' : {
+            px: 2,
+            py: 1.5,
+
+            '&::placeholder' : {
+                color: '#92909A',
+                opacity: 1
+            }
+        }
+    }
+
     return(
         <Card
             elevation= { 0 }
@@ -53,9 +85,9 @@ function ContactForm() {
         >
             <CardContent
                 sx={{
-                    p: 3,
+                    p: 3.5,
                     '&:last-child': {
-                        pb: 3
+                        pb: 3.5
                     }
                 }}
             >
@@ -65,7 +97,7 @@ function ContactForm() {
                     sx={{
                         display: 'flex',
                         flexDirection: 'column',
-                        gap: 2
+                        gap: 2.5
                     }}
                 >
 
@@ -74,23 +106,23 @@ function ContactForm() {
                         sx={{
                             display: 'flex',
                             alignItems: 'flex-start',
-                            gap: 1.5,
+                            gap: 1.75,
                             bgcolor: '#F1EDF1',
-                            borderRadius: 2,
-                            p: 2
+                            borderRadius: '12px',
+                            p: 2.5
                         }}
                     >
                         <FaCircleInfo 
                             color= '#005AC2'
-                            size= { 15 }
+                            size= { 18 }
                         />
 
                         <Box>
-                            <Typography sx={{ fontSize: 12, fontWeight: 600 }}>
+                            <Typography sx={{ fontSize: 14, fontWeight: 600 }}>
                                 Client-Side Prototype Form
                             </Typography>
 
-                            <Typography sx={{ fontSize: 11, color: '#45404A' }}>
+                            <Typography sx={{ fontSize: 13, color: '#45404A', lineHeight: 1.6 }}>
                                 Note: This form simulates instant client-side feedback.
                                 For urgent matters, email me directly at 
 
@@ -121,7 +153,7 @@ function ContactForm() {
                         }}
                     >
                         <Box>
-                            <Typography sx={{ fontSize: 12, mb: 0.75 }}>
+                            <Typography sx={{ fontSize: 13, fontWeight: 400, mb: 0.75, color: '#1B1B1E' }}>
                                 Your Name <Box component= 'span' sx={{ color: 'red' }}>*</Box>
                             </Typography>
 
@@ -133,11 +165,12 @@ function ContactForm() {
                                 value= { formData.name }
                                 onChange= { handleChange }
                                 size= 'small'
+                                sx= {inputStyles}
                             />
                         </Box>
 
                         <Box>
-                            <Typography sx={{ fontSize: 12, mb: 0.75 }}>
+                            <Typography sx={{ fontSize: 13, fontWeight: 400, mb: 0.75, color: '#1B1B1E' }}>
                                 Email Address <Box component= 'span' sx={{ color: 'red' }}>*</Box>
                             </Typography>
 
@@ -145,17 +178,19 @@ function ContactForm() {
                                 fullWidth
                                 required
                                 type= 'email'
+                                name= 'email'
                                 placeholder= 'e.g. christopherlet@example.com'
                                 value= { formData.email }
                                 onChange={ handleChange }
                                 size= 'small'
+                                sx= {inputStyles}
                             />
                         </Box>
                     </Box>
 
                     {/* Subject */}
                     <Box>
-                        <Typography sx={{ fontSize: 12, mb: 0.75 }}>
+                        <Typography sx={{ fontSize: 13, fontWeight: 400, mb: 0.75, color: '#1B1B1E' }}>
                             Subject
                         </Typography>
 
@@ -166,6 +201,7 @@ function ContactForm() {
                             value= { formData.subject }
                             onChange={ handleChange }
                             size= 'small'
+                            sx= {inputStyles}
                         />
                     </Box>
 
@@ -178,12 +214,12 @@ function ContactForm() {
                                 mb: 0.75
                             }}
                         >
-                            <Typography sx={{ fontSize: 12 }}>
+                            <Typography sx={{ fontSize: 13, fontWeight: 400, mb: 0.75, color: '#1B1B1E' }}>
                                 Message <Box component= 'span' sx={{ color: 'red' }}>*</Box>
                             </Typography>
 
-                            <Typography sx={{ fontSize: 10, color: '#777' }}>
-                                {formData.message.length} /1000
+                            <Typography sx={{ fontSize: 11, color: '#777' }}>
+                                {formData.message.length} / 1000
                             </Typography>
                         </Box>
 
@@ -199,6 +235,23 @@ function ContactForm() {
                             inputProps={{
                                 maxLength: 1000
                             }}
+                            sx={{
+                                ...inputStyles,
+
+                                '& .MuiOutlinedInput-root' : {
+                                    ...inputStyles['& .MuiOutlinedInput-root'],
+                                    height: 'auto',
+                                    minHeight: 150,
+                                    alignItems: 'flex-start',
+                                    boxSizing: 'border-box'
+                                },
+
+                                '& .MuiOutlinedInput-input' : {
+                                    px: 2,
+                                    py: 1.75,
+                                    boxSizing: 'border-box'
+                                }
+                            }}
                         />
                     </Box>
 
@@ -212,7 +265,7 @@ function ContactForm() {
                                 gap: 0.75
                             }}
                         >
-                            <Typography sx={{ fontSize: 11 }}>
+                            <Typography sx={{ fontSize: 12 }}>
                                 Quick Topic:
                             </Typography>
 
@@ -227,10 +280,19 @@ function ContactForm() {
                                     size= 'small'
                                     onClick= {() => handleTopic(topic)}
                                     sx={{
-                                        height: 22,
-                                        fontSize: 10,
+                                        height: 26,
+                                        fontSize: 11,
                                         bgcolor: '#F1EDF1',
-                                        cursor: 'pointer'
+                                        cursor: 'pointer',
+                                        borderRadius: '20px',
+
+                                        '& .MuiChip-label' : {
+                                            px: 1.5
+                                        },
+
+                                        '&:hover' : {
+                                            bgcolor: '#E5DFE9'
+                                        }
                                     }}
                                 />
                             ))}
@@ -243,38 +305,52 @@ function ContactForm() {
                             display: 'flex',
                             alignItems: 'center',
                             justifyContent: 'space-between',
-                            flexWrap: 'wrap',
                             gap: 2,
                             mt: 0.5
                         }}
                     >
-                        <FaLock size= { 11 } color= '#777'/>
+                        <Box
+                            sx={{
+                                display: 'flex',
+                                alignItems: 'center',
+                                gap: 1
+                            }}
+                        >
+                            <FaLock size={12} color="#777"/>
 
-                        <Typography sx={{ fontSize: 11, color: '#777' }}>
-                            No Spam guarantee
-                        </Typography>
+                            <Typography sx={{
+                                fontSize: 12,
+                                color: '#777'
+                            }}>
+                                No spam guarantee
+                            </Typography>
+                        </Box>
+
+                        <Button
+                            type="submit"
+                            variant="contained"
+                            endIcon={<FaPaperPlane/>}
+                            sx={{
+                                bgcolor: '#005AC2',
+                                borderRadius: '12px',
+                                px: 2.5,
+                                py: 1.5,
+                                minWidth: 157,
+                                minHeight: 48,
+                                fontSize: 13,
+                                fontWeight: 600,
+                                textTransform: 'none',
+                                boxShadow: 'none',
+
+                                '&:hover': {
+                                    bgcolor: '#004A9F',
+                                    boxShadow: 'none'
+                                }
+                            }}
+                        >
+                            Send Message
+                        </Button>
                     </Box>
-
-                    <Button
-                        type= 'submit'
-                        variant= 'contained'
-                        endIcon= { <FaPaperPlane/> }
-                        sx={{
-                            bgcolor: '#005AC2',
-                            borderRadius: 2,
-                            px: 2.5,
-                            py: 1,
-                            fontSize: 11,
-                            textTransform: 'none',
-                            boxShadow: 'none',
-                            '&:hover': {
-                                bgcolor: '#004A9F',
-                                boxShadow: 'none'
-                            }
-                        }}
-                    >
-                        Send Message
-                    </Button>
                 </Box>
             </CardContent>
         </Card>

@@ -1,10 +1,11 @@
-import { FaArrowUpRightFromSquare } from "react-icons/fa6"
+import { FaArrowUpRightFromSquare, FaEnvelope, FaCode } from "react-icons/fa6"
 
 import type { ReactNode } from 'react'
 import {  Box, Typography, Card, CardContent, Button, Chip } from "@mui/material"
 
 interface ContactInfoCardProps {
     icon: ReactNode
+    decorationIcon?: ReactNode
     label: string
     title: string
     description: string
@@ -20,6 +21,7 @@ interface ContactInfoCardProps {
 
 function ContactInfoCard({ 
     icon, 
+    decorationIcon,
     label, 
     title, 
     description, 
@@ -37,6 +39,8 @@ function ContactInfoCard({
             elevation={0}
             sx={{
                 width: '100%',
+                position: 'relative',
+                overflow: 'hidden',
                 bgcolor: '#F5F2F6',
                 borderRadius: '14px',
                 transition: 'all 0.25s ease',
@@ -46,8 +50,27 @@ function ContactInfoCard({
                 }
             }}
         >
+            {decorationIcon && (
+                <Box
+                    sx={{
+                        position: 'absolute',
+                        top: 24,
+                        right: 20,
+                        color: '#DDE0ED',
+                        fontSize: 55,
+                        opacity: 0.9,
+                        pointerEvents: 'none',
+                        zIndex: 0
+                    }}
+                >
+                    {decorationIcon}
+                </Box>
+            )}
+
             <CardContent
                 sx={{
+                    position: 'relative',
+                    zIndex: 1,
                     p: 3,
                     '&:last-child': {
                         pb: 3
@@ -72,15 +95,15 @@ function ContactInfoCard({
                     >
                         <Box
                             sx={{
-                                width: 32,
-                                height: 32,
+                                width: 40,
+                                height: 40,
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 bgcolor: '#EAE6EF',
                                 color: '#005AC2',
-                                borderRadius: '9px',
-                                fontSize: 16
+                                borderRadius: '10px',
+                                fontSize: 18
                             }}
                         >
                             {icon}
@@ -88,8 +111,8 @@ function ContactInfoCard({
 
                         <Typography
                             sx={{
-                                fontSize: 12,
-                                fontfamily: 'var(--font-sub)',
+                                fontSize: 14,
+                                fontFamily: 'var(--font-sub)',
                                 color: '#45404A'
                             }}
                         >
@@ -102,12 +125,17 @@ function ContactInfoCard({
                             label={badge}
                             size="small"
                             sx={{
-                                height: 21,
-                                fontsize: 10,
-                                fontfamily: 'var(--font-sub)',
-                                bgcolor: '#EAE6EF',
-                                borderradius: 1,
-                                color: '#45404A'
+                                height: 24,
+                                fontSize: 13,
+                                fontFamily: 'var(--font-sub)',
+                                bgcolor: 'transparent',
+                                color: '#45404A',
+                                borderRadius: 0,
+                                position: 'relative',
+                                zIndex: 2,
+                                '& .MuiChip-label' : {
+                                    px: 0
+                                }
                             }}
                         />
                     )}
@@ -117,12 +145,12 @@ function ContactInfoCard({
                 <Box sx={{ mb: 1.75 }}>
                     <Typography
                         sx={{
-                            fontsize: 16,
-                            fontweight: 500,
+                            fontSize: 19,
+                            fontWeight: 600,
                             color: '#1B1B1E',
-                            fontfamily: 'var(--font-body)',
+                            fontFamily: 'var(--font-body)',
                             overflowWrap: 'anywhere',
-                            mb: 0.25
+                            mb: 0.75
                         }}
                     >
                         {title}
@@ -130,10 +158,10 @@ function ContactInfoCard({
 
                     <Typography
                         sx={{
-                            fontsize: 13,
+                            fontSize: 15,
                             color: '#45404A',
-                            fontfamily: 'var(--font-body)',
-                            lineHeight: 1.5
+                            fontFamily: 'var(--font-body)',
+                            lineHeight: 1.6
                         }}
                     >
                         {description}
@@ -145,26 +173,26 @@ function ContactInfoCard({
                     sx={{
                         display: 'flex',
                         alignItems: 'center',
-                        flexwrap: 'wrap',
+                        flexWrap: 'wrap',
                         gap: 1
                     }}
                 >
                     {secondaryActionLabel && (
                         <Button
                             size= 'small'
-                            onclick= {secondaryActionLabel.onClick}
+                            onClick= {secondaryActionLabel.onClick}
                             sx={{
                                 bgcolor: '#EAE6EF',
                                 color: '#1B1B1E',
-                                borderradius: 2,
+                                borderRadius: 2,
                                 px: 1.75,
-                                py: 0.65,
-                                fontsize: 11,
+                                py: 0.8,
+                                fontSize: 12,
                                 textTransform: 'none',
-                                boxshadow: 'none',
+                                boxShadow: 'none',
                                 '&:hover': {
                                     bgcolor: '#DED9E6',
-                                    boxshadow: 'none'
+                                    boxShadow: 'none'
                                 }
                             }}
                         >
@@ -194,9 +222,9 @@ function ContactInfoCard({
                             bgcolor: isSolid ? '#303033' : 'transparent',
                             color: isSolid ? '#FFFFFF' : '#005AC2',
                             borderRadius: isSolid ? '12px' : 2,
-                            px: isSolid ? 2 : 1,
-                            py: isSolid ? 1 : 0.65,
-                            fontSize: 11,
+                            px: isSolid ? 2.25 : 1.5,
+                            py: isSolid ? 1.5 : 1,
+                            fontSize: 13,
                             fontWeight: isSolid ? 600 : 500,
                             textTransform: 'none',
                             '&:hover': {

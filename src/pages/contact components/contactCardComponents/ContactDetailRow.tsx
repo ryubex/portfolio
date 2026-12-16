@@ -13,20 +13,21 @@ function ContactDetailRow({ icon, title, description }: ContactDetailRowProps) {
             sx={{
                 display: 'flex',
                 alignItems: 'flex-start',
-                gap: 1.5
+                gap: 1.75
             }}
         >
             <Box
                 sx={{
-                    width: 30,
-                    height: 30,
-                    flexshrink: 0,
+                    width: 36,
+                    height: 36,
+                    flexShrink: 0,
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     bgcolor: '#F1EDF1',
                     color: '#005AC2',
-                    borderRadius: 2
+                    borderRadius: 2,
+                    fontSize: 16
                 }}
             >
                 {icon}
@@ -35,10 +36,12 @@ function ContactDetailRow({ icon, title, description }: ContactDetailRowProps) {
             <Box sx={{ flex: 1 }}>
                 <Typography
                     sx={{
-                        fontSize: 13,
-                        fontWeight: 500,
+                        fontSize: 19,
+                        fontWeight: 600,
                         color: '#1B1B1E',
-                        fontfamily: 'var(--font-body)'
+                        fontFamily: 'var(--font-body)',
+                        overflowWrap: 'anywhere',
+                        mb: 0.75
                     }}
                 >
                     {title}
@@ -46,10 +49,10 @@ function ContactDetailRow({ icon, title, description }: ContactDetailRowProps) {
 
                 <Typography
                     sx={{
-                        fontSize: 12,
+                        fontSize: 13,
                         color: '#45404A',
-                        lineheight: 1.5,
-                        fontfamily: 'var(--font-body)',
+                        lineHeight: 1.5,
+                        fontFamily: 'var(--font-body)',
                     }}
                 >
                     {description}

@@ -41,9 +41,9 @@ function ContactInfoPanel() {
         >
             <CardContent
                 sx={{
-                    p: 2.75,
+                    p: 3,
                     '&:last-child': {
-                        pb: 2.75
+                        pb: 3
                     }
                 }}
             >
@@ -58,8 +58,8 @@ function ContactInfoPanel() {
                 >
                     <Typography
                         sx={{
-                            fontSize: 12,
-                            fontfamily: 'var(--font-sub)',
+                            fontSize: 13,
+                            fontFamily: 'var(--font-sub)',
                             color: '#45404A',
                             letterSpacing: '0.2px'
                         }}
@@ -82,8 +82,8 @@ function ContactInfoPanel() {
                     sx={{
                         display: 'flex',
                         flexDirection: 'column',
-                        gap: 2,
-                        mb: 2
+                        gap: 2.5,
+                        mb: 2.5
                     }}
                 >
                     <ContactDetailRow
@@ -109,8 +109,8 @@ function ContactInfoPanel() {
                         gap: 1,
                         bgcolor: '#F1EDF1',
                         borderRadius: '9px',
-                        px: 1.5,
-                        py: 1
+                        px: 1.75,
+                        py: 1.25
                     }}
                 >
                     <Box
@@ -150,19 +150,19 @@ function ContactInfoPanel() {
                 {/* Footer */}
                 <Box
                     sx={{
-                        mt: 1.75,
-                        p: 1.5,
+                        mt: 2,
+                        p: 1.75,
                         bgcolor: '#F1EDF1',
                         borderRadius: '10px'
                     }}
                 >
                     <Typography
                         sx={{
-                            fontSize: 12,
-                            fontstyle: 'italic',
+                            fontSize: 13,
+                            fontStyle: 'italic',
                             lineHeight: 1.7,
                             color: '#45404A',
-                            fontFamily: 'var (--font-body)'
+                            fontFamily: 'var(--font-body)'
                         }}
                     >
                         "I typically respond within 24 hours.

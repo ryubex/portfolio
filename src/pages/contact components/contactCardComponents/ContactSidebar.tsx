@@ -3,7 +3,7 @@ import { Box } from '@mui/material'
 import ContactInfoCard from './ContactInfoCard'
 import ContactInfoPanel from './ContactInfoPanel'
 
-import { FaAt, FaGithub } from "react-icons/fa6"
+import { FaAt, FaCode, FaEnvelope, FaGithub } from "react-icons/fa6"
 
 function ContactSidebar() {
     return (
@@ -18,6 +18,7 @@ function ContactSidebar() {
             {/* Direct Email */}
             <ContactInfoCard
                 icon= { <FaAt /> }
+                decorationIcon= { <FaEnvelope /> }
                 label= 'DIRECT EMAIL'
                 title= 'christopherlet213@gmail.com'
                 description= 'Click to open default email client'
@@ -38,6 +39,7 @@ function ContactSidebar() {
             {/* GitHub */}
             <ContactInfoCard
                 icon= { <FaGithub /> }
+                decorationIcon= { <FaCode /> }
                 label= 'GITHUB'
                 title= 'github.com/rubex'
                 description= 'Repositories, experimental widgets, & contributions'
