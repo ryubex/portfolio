@@ -11,21 +11,36 @@ interface ContactInfoCardProps {
     badge?: string
     actionLabel: string
     actionHref: string
+    actionVariant?: 'text' | 'solid'
     secondaryActionLabel?: {
         label: string
         onClick: () => void
     }
 }
 
-function ContactInfoCard({ icon, label, title, description, badge, actionLabel, actionHref, secondaryActionLabel }: ContactInfoCardProps) {
+function ContactInfoCard({ 
+    icon, 
+    label, 
+    title, 
+    description, 
+    badge, 
+    actionLabel, 
+    actionHref, 
+    actionVariant = 'text',
+    secondaryActionLabel 
+}: ContactInfoCardProps) {
+
+    const isSolid = actionVariant === 'solid'
+
     return (
         <Card
             elevation={0}
             sx={{
                 width: '100%',
                 bgcolor: '#F5F2F6',
-                borderRadius: 3,
+                borderRadius: '14px',
                 transition: 'all 0.25s ease',
+                border: '1px solid rgba(0, 0, 0, 0.025',
                 '&:hover': {
                     boxShadow: '0px 4px 16px rgba(0, 0, 0, 0.04)',
                 }
@@ -33,9 +48,9 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
         >
             <CardContent
                 sx={{
-                    p: 2.5,
+                    p: 3,
                     '&:last-child': {
-                        pb: 2.5
+                        pb: 3
                     }
                 }}
             >
@@ -45,7 +60,7 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'space-between',
-                        mb: 1.5
+                        mb: 1.25
                     }}
                 >
                     <Box
@@ -57,14 +72,15 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
                     >
                         <Box
                             sx={{
-                                width: 30,
-                                height: 30,
+                                width: 32,
+                                height: 32,
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'center',
                                 bgcolor: '#EAE6EF',
                                 color: '#005AC2',
-                                borderRadius: 2
+                                borderRadius: '9px',
+                                fontSize: 16
                             }}
                         >
                             {icon}
@@ -72,7 +88,7 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
 
                         <Typography
                             sx={{
-                                fontSize: 13,
+                                fontSize: 12,
                                 fontfamily: 'var(--font-sub)',
                                 color: '#45404A'
                             }}
@@ -91,20 +107,22 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
                                 fontfamily: 'var(--font-sub)',
                                 bgcolor: '#EAE6EF',
                                 borderradius: 1,
+                                color: '#45404A'
                             }}
                         />
                     )}
                 </Box>
 
                 {/* Card Information */}
-                <Box sx={{ mb: 1.5 }}>
+                <Box sx={{ mb: 1.75 }}>
                     <Typography
                         sx={{
                             fontsize: 16,
                             fontweight: 500,
                             color: '#1B1B1E',
                             fontfamily: 'var(--font-body)',
-                            overflowWrap: 'anywhere'
+                            overflowWrap: 'anywhere',
+                            mb: 0.25
                         }}
                     >
                         {title}
@@ -114,7 +132,8 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
                         sx={{
                             fontsize: 13,
                             color: '#45404A',
-                            fontfamily: 'var(--font-body)'
+                            fontfamily: 'var(--font-body)',
+                            lineHeight: 1.5
                         }}
                     >
                         {description}
@@ -138,10 +157,10 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
                                 bgcolor: '#EAE6EF',
                                 color: '#1B1B1E',
                                 borderradius: 2,
-                                px: 1.5,
-                                py: 0.5,
+                                px: 1.75,
+                                py: 0.65,
                                 fontsize: 11,
-                                texttransform: 'none',
+                                textTransform: 'none',
                                 boxshadow: 'none',
                                 '&:hover': {
                                     bgcolor: '#DED9E6',
@@ -166,15 +185,24 @@ function ContactInfoCard({ icon, label, title, description, badge, actionLabel, 
                             ? 'noopener noreferrer'
                             : undefined
                         }
+                        fullWidth= {isSolid}
                         size= 'small'
-                        endIcon= {<FaArrowUpRightFromSquare size={12} />}
+                        endIcon= {<FaArrowUpRightFromSquare size={11} />}
                         sx={{
-                            bgcolor: '#005AC2',
+                            flex: isSolid ? '1 1 100%' : '0 0 auto',
+                            justifyContent: isSolid ? 'space-between' : 'flex-start',
+                            bgcolor: isSolid ? '#303033' : 'transparent',
+                            color: isSolid ? '#FFFFFF' : '#005AC2',
+                            borderRadius: isSolid ? '12px' : 2,
+                            px: isSolid ? 2 : 1,
+                            py: isSolid ? 1 : 0.65,
                             fontSize: 11,
+                            fontWeight: isSolid ? 600 : 500,
                             textTransform: 'none',
                             '&:hover': {
-                                bgcolor: 'transparent',
-                                textDecoration: 'underline'
+                                bgcolor: isSolid ? '#444448' : 'transparent',
+                                boxShadow: 'none',
+                                textDecoration: isSolid ? 'none' : 'underline'
                             }
                         }}
                     >   

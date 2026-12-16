@@ -35,14 +35,15 @@ function ContactInfoPanel() {
                 width: '100%',
                 bgcolor: '#FFFFFF',
                 border: '1px solid #EEEAF0',
-                borderRadius: 3
+                borderRadius: '14px',
+                boxShadow: 'none'
             }}
         >
             <CardContent
                 sx={{
-                    p: 2.5,
+                    p: 2.75,
                     '&:last-child': {
-                        pb: 2.5
+                        pb: 2.75
                     }
                 }}
             >
@@ -57,9 +58,10 @@ function ContactInfoPanel() {
                 >
                     <Typography
                         sx={{
-                            fontSize: 16,
+                            fontSize: 12,
                             fontfamily: 'var(--font-sub)',
-                            color: '#45404A'
+                            color: '#45404A',
+                            letterSpacing: '0.2px'
                         }}
                     >
                         TELEMETRY // LOGISTICS
@@ -67,8 +69,8 @@ function ContactInfoPanel() {
 
                     <Box
                         sx={{
-                            width: 9,
-                            height: 9,
+                            width: 10,
+                            height: 10,
                             borderRadius: '50%',
                             bgcolor: '#007F8B'
                         }}
@@ -106,7 +108,7 @@ function ContactInfoPanel() {
                         justifyContent: 'space-between',
                         gap: 1,
                         bgcolor: '#F1EDF1',
-                        borderRadius: 2,
+                        borderRadius: '9px',
                         px: 1.5,
                         py: 1
                     }}
@@ -115,12 +117,19 @@ function ContactInfoPanel() {
                         sx={{
                             display: 'flex',
                             alignItems: 'center',
-                            gap: 1
+                            gap: 1,
+                            color: '#45404A'
                         }}
                     >
-                        <FaRegClock />
+                        <FaRegClock size= {13}/>
 
-                        <Typography sx={{ fontSize: 11 }}>
+                        <Typography 
+                            sx={{ 
+                                fontSize: 11,
+                                fontFamily: 'var(--font-sub)',
+                                color: '#45404A'
+                            }}
+                        >
                             Current Manila Time:
                         </Typography>
                     </Box>
@@ -128,7 +137,10 @@ function ContactInfoPanel() {
                     <Typography 
                         sx={{ 
                             fontSize: 11,
-                            fontWeight: 600 
+                            fontWeight: 600,
+                            fontFamily: 'var(--font-sub)',
+                            color: '#1B1B1E',
+                            whiteSpace: 'nowrap'
                         }}
                     >
                         {currentTime}
@@ -138,18 +150,19 @@ function ContactInfoPanel() {
                 {/* Footer */}
                 <Box
                     sx={{
-                        mt: 2,
+                        mt: 1.75,
                         p: 1.5,
                         bgcolor: '#F1EDF1',
-                        borderRadius: 2
+                        borderRadius: '10px'
                     }}
                 >
                     <Typography
                         sx={{
                             fontSize: 12,
                             fontstyle: 'italic',
-                            lineHeight: 1.6,
-                            color: '#45404A'
+                            lineHeight: 1.7,
+                            color: '#45404A',
+                            fontFamily: 'var (--font-body)'
                         }}
                     >
                         "I typically respond within 24 hours.

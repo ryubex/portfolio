@@ -11,7 +11,7 @@ function ContactSidebar() {
             sx={{
                 display: 'flex',
                 flexDirection: 'column',
-                gap: 2,
+                gap: '22px',
                 width: '100%'
             }}
         >
@@ -21,14 +21,16 @@ function ContactSidebar() {
                 label= 'DIRECT EMAIL'
                 title= 'christopherlet213@gmail.com'
                 description= 'Click to open default email client'
+                badge= 'PRIMARY'
                 actionLabel= 'Send Email'
                 actionHref= 'mailto:christopherlet213@gmail.com'
+                actionVariant= 'text'
                 secondaryActionLabel= {{
-                    label: 'Copy Email',
+                    label: '▢  Copy Email',
                     onClick: () => {
                         navigator.clipboard.writeText(
-                                'christopherlet213@gmail.com'
-                            )
+                            'christopherlet213@gmail.com'
+                        )
                     }
                 }}
             /> 
@@ -42,6 +44,7 @@ function ContactSidebar() {
                 badge= 'Open Source'
                 actionLabel= 'Visit Ryubex on GitHub'
                 actionHref= 'https://github.com/ryubex'
+                actionVariant= 'solid'
             />
 
             {/* Telemetry / Logistics */}

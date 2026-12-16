@@ -8,7 +8,12 @@ function ContactContent() {
         <Box
             sx={{
                 width: "100%",
-                boxShadow: "none"
+                boxShadow: "none",
+                pb: {
+                    xs: 3,
+                    sm: 4,
+                    md: 5
+                }
             }}
         >
             <Box
