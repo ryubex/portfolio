@@ -21,7 +21,7 @@ function ContactInfoPanel() {
 
             setCurrentTime(`${time} PHT`)
         }
-        updateTime
+        updateTime()
 
         const interval = setInterval(updateTime, 1000)
 
