@@ -1,10 +1,33 @@
 import { Box, Card, CardContent, Typography } from '@mui/material'
 
+import { useState, useEffect } from 'react'
 import { FaRegCompass, FaRegClock, FaRegFolder } from "react-icons/fa6"
 
 import ContactDetailRow from './ContactDetailRow'
 
 function ContactInfoPanel() {
+
+    const [ currentTime, setCurrentTime ] = useState('')
+
+    useEffect(() => {
+        const updateTime = () => {
+            const time = new Intl.DateTimeFormat('en-US', {
+                timeZone: 'Asia/Manila',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit',
+                hour12: true
+            }).format(new Date())
+
+            setCurrentTime(`${time} PHT`)
+        }
+        updateTime
+
+        const interval = setInterval(updateTime, 1000)
+
+        return () => clearInterval(interval) 
+    }, [])
+
     return(
         <Card
             elevation={0}
@@ -108,7 +131,7 @@ function ContactInfoPanel() {
                             fontWeight: 600 
                         }}
                     >
-                        09:05:00 PM PHT
+                        {currentTime}
                     </Typography>
                 </Box>
 

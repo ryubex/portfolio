@@ -1,24 +1,37 @@
 import { Box } from '@mui/material'
 
 import ContactSidebar from './contactCardComponents/ContactSidebar'
+import ContactForm from './contactCardComponents/ContactForm'
 
 function ContactContent() {
     return (
         <Box
             sx={{
-                display: 'grid',
-                gridTemplateColumns: {
-                    xs: '1fr',
-                    md: '0.9fr 1.3fr'
-                },
-                gap: 3,
-                alignItems: 'start'
+                width: "100%",
+                boxShadow: "none"
             }}
         >
-            {/* Left Side Cards */}
-            <ContactSidebar />
+            <Box
+                sx={{
+                    display: 'grid',
+                    gridTemplateColumns: {
+                        xs: '1fr',
+                        md: '0.9fr 1.3fr'
+                    },
+                    gap: 3,
+                    alignItems: 'start',
+                    px: {
+                        xs: 2,
+                        sm: 3
+                    }
+                }}
+            >
+                {/* Left Side Cards */}
+                <ContactSidebar />
 
-            {/* Right Side Card */}
+                {/* Right Side Card */}
+                <ContactForm />
+            </Box>
         </Box>
     )
 }

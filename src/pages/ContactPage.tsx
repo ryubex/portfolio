@@ -1,4 +1,5 @@
 import ContactHeader from "./contact components/ContactHeader"
+import ContactContent from "./contact components/ContactContent"
 
 
 import { Box } from "@mui/material"
@@ -25,7 +26,7 @@ function ContactPage() {
             <ContactHeader />
 
             {/* Second Section/Technology Section */}
-            
+            <ContactContent />
 
             {/* Third Section/Featured Projects */}
             
