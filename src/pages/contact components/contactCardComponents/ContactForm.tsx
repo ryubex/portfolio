@@ -232,8 +232,10 @@ function ContactForm() {
                             placeholder= 'Tell me about your projects, team, or opportunity...'
                             value= { formData.message }
                             onChange={ handleChange }
-                            inputProps={{
-                                maxLength: 1000
+                            slotProps={{
+                                htmlInput: {
+                                    maxLength: 1000
+                                }
                             }}
                             sx={{
                                 ...inputStyles,
