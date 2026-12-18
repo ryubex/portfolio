@@ -14,7 +14,14 @@ import MenuItem from '@mui/material/MenuItem';
 import Logo from '../logo/Logo';
 import AvailabilityBadge from './AvailabilityBadge';
 
-const pages = ['Home', 'About', 'Projects', 'Contact'];
+import { NavLink } from "react-router-dom"
+
+const pages = [
+    { name: 'Home', path: '/', end: true },
+    { name: 'About', path: '/about' },
+    { name: 'Projects', path: '/projects' },
+    { name: 'Contact', path: '/contact' }, 
+]
 const settings = ['Profile', 'Account', 'Dashboard', 'Logout'];
 
 function ResponsiveAppBar() {
@@ -117,8 +124,16 @@ function ResponsiveAppBar() {
                     sx={{ display: { xs: 'block', md: 'none' } }}
                     >
                     {pages.map((page) => (
-                        <MenuItem key={page} onClick={handleCloseNavMenu}>
-                        <Typography sx={{ textAlign: 'center' }}>{page}</Typography>
+                        <MenuItem
+                            key= {page.name}
+                            onClick= {handleCloseNavMenu}
+                            component= {NavLink}
+                            to= {page.path}
+                            end= {page.end}
+                        >
+                            <Typography sx={{ textAlign: 'center' }}>
+                                {page.name}
+                            </Typography>
                         </MenuItem>
                     ))}
                     </Menu>
@@ -134,11 +149,22 @@ function ResponsiveAppBar() {
                 >
                     {pages.map((page) => (
                         <Button
-                            key={page}
-                            onClick={handleCloseNavMenu}
-                            sx={{ my: 2, color: 'black', fontFamily: 'var(--font-body)', display: 'block' }}
+                            key= {page.name}
+                            component= {NavLink}
+                            to= {page.path}
+                            end= {page.end}
+                            sx={{
+                                my: 2,
+                                color: 'black',
+                                fontFamily: 'var(--font-body)',
+                                display: 'block',
+                                '&.active': {
+                                    color: '#7C4DFF',
+                                    fontWeight: 700
+                                }
+                            }}
                         >
-                            {page}
+                            {page.name}
                         </Button>
                     ))}
                 </Box>
