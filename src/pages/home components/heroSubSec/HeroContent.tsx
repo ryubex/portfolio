@@ -1,5 +1,6 @@
 import { Box, Typography, Button, Chip } from "@mui/material";
 import Stack from '@mui/material/Stack'
+import { NavLink } from "react-router-dom";
 
 import ArrowForwardIcon from '@mui/icons-material/ArrowForward'
 import MailOutlineIcon from '@mui/icons-material/MailOutlined'
@@ -133,6 +134,8 @@ function HeroContent() {
                     sx={{ flexWrap: 'wrap'}}
                 >
                     <Button
+                        component= {NavLink}
+                        to= '/projects'
                         variant= "contained"
                         endIcon= {<ArrowForwardIcon />}
                         sx={{
@@ -156,6 +159,8 @@ function HeroContent() {
                     </Button>
 
                     <Button
+                        component= {NavLink}
+                        to= 'contact'
                         variant= "contained"
                         startIcon={<MailOutlineIcon />}
                         sx={{

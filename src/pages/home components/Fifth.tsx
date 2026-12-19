@@ -1,6 +1,7 @@
 import { Box, Typography, Stack, Chip, Button } from "@mui/material"
 import { BiSend } from "react-icons/bi"
 import { BsPerson } from "react-icons/bs"
+import { NavLink } from "react-router-dom"
 
 
 function Fifth() {
@@ -162,6 +163,8 @@ function Fifth() {
                     sx={{ flexWrap: 'wrap'}}
                 >
                     <Button
+                        component= {NavLink}
+                        to= '/contact'
                         variant= "contained"
                         startIcon= {<BiSend />}
                         sx={{
@@ -187,6 +190,8 @@ function Fifth() {
                     </Button>
 
                     <Button
+                        component= {NavLink}
+                        to= '/about'
                         variant= "contained"
                         endIcon={<BsPerson />}
                         sx={{

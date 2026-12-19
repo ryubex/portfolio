@@ -1,5 +1,5 @@
-
 import { Box, Button, Typography } from "@mui/material";
+import { NavLink } from "react-router-dom";
 
 import ProjectCard from "../../components/ProjectCard";
 import { projects } from "../../data/projects";
@@ -91,6 +91,8 @@ function Featured() {
                         </Typography>
 
                         <Button
+                            component= {NavLink}
+                            to= '/projects'
                             sx={{
                                 flexShrink: 0,
                                 whiteSpace: "nowrap",

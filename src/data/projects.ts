@@ -21,7 +21,7 @@ export const projects: Project[] = [
             dynamic hardware spec filters, item count tracking, and persistent order totals.`,
         image: "",
         tags: ['React', 'Tailwind CSS', 'Cart State', 'FakeStore API'],
-        liveDemo: 'pixelparts.netlify.app',
+        liveDemo: 'https://pixelparts.netlify.app/',
         github: 'https://github.com/ryubex/pixel-parts'
     },
 
