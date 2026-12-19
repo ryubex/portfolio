@@ -1,7 +1,7 @@
-
 import { MdTerminal, MdOutlineMail, MdOutlineShare } from "react-icons/md";
 
 import { Box, Typography, Stack, Button, Chip } from "@mui/material";
+import { NavLink } from "react-router-dom";
 
 function Footer() {
     return (
@@ -142,6 +142,9 @@ function Footer() {
                     }}
                 >
                     <Button
+                        href= 'https://github.com/ryubex'
+                        target= '_blank'
+                        rel= 'noopener noreferrer'
                         startIcon={<MdTerminal />}
                         sx={{
                             flexShrink: 0,
@@ -153,6 +156,8 @@ function Footer() {
                     </Button>
 
                     <Button
+                        component= {NavLink}
+                        to= '/contact'
                         startIcon={<MdOutlineMail />}
                         sx={{
                             flexShrink: 0,
@@ -163,7 +168,10 @@ function Footer() {
                         Email
                     </Button>
 
-                    <Button                       
+                    <Button  
+                        href= 'https://www.linkedin.com/in/christopher-john-let-04302b283'                     
+                        target= '_blank'
+                        rel= 'noopener noreferrer'
                         startIcon={<MdOutlineShare />}
                         sx={{
                             flexShrink: 0,
