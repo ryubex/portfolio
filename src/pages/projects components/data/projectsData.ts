@@ -53,8 +53,8 @@ export const projects: Project[] = [
             `Fake Store API`,
             `Netlify`
         ],
-        liveUrl: '',
-        sourceUrl: ''
+        liveUrl: 'https://pixelparts.netlify.app/',
+        sourceUrl: 'https://github.com/ryubex/pixel-parts'
     },
 
     {
@@ -83,6 +83,6 @@ export const projects: Project[] = [
             `REST Architecture`
         ],
         liveUrl: '',
-        sourceUrl: ''
+        sourceUrl: 'https://github.com/ryubex/cinesearch'
     }
 ]
