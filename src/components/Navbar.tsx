@@ -56,7 +56,7 @@ function ResponsiveAppBar() {
         <Container maxWidth='xl'
             sx={{
                 backgroundcolor: '#FAF9FD',
-                px: { xs: 2, sm: 3, md: 4 }
+                px: { xs: 2, sm: 3, md: 3 }
             }}>
             <Toolbar 
                 disableGutters
