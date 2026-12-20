@@ -1,4 +1,4 @@
-import { FaArrowUpRightFromSquare, FaEnvelope, FaCode } from "react-icons/fa6"
+import { FaArrowUpRightFromSquare } from "react-icons/fa6"
 
 import type { ReactNode } from 'react'
 import {  Box, Typography, Card, CardContent, Button, Chip } from "@mui/material"

@@ -53,7 +53,11 @@ function ResponsiveAppBar() {
             zIndex: (theme) => theme.zIndex.appBar
         }}
     >
-        <Container maxWidth="xl disableGutter#FAF9FDs">
+        <Container maxWidth='xl'
+            sx={{
+                backgroundcolor: '#FAF9FD',
+                px: { xs: 2, sm: 3, md: 4 }
+            }}>
             <Toolbar 
                 disableGutters
                 sx={{
