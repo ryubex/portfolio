@@ -1,5 +1,6 @@
-
 import { Box, Typography, Stack, Button } from "@mui/material"
+import { NavLink } from "react-router-dom"
+
 import { BiMessageDetail } from "react-icons/bi"
 import { BsArrowRight } from "react-icons/bs"
 
@@ -154,6 +155,8 @@ function Connect() {
 
                     {/* Primary Button */}
                     <Button
+                        component= {NavLink}
+                        to= '/contact'
                         variant="contained"
                         startIcon={<BiMessageDetail />}
                         sx={{
@@ -184,6 +187,8 @@ function Connect() {
 
                     {/* Secondary Button */}
                     <Button
+                        component= {NavLink}
+                        to= '/projects'
                         variant="contained"
                         endIcon={<BsArrowRight />}
                         sx={{

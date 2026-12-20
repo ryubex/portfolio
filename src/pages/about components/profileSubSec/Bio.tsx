@@ -1,4 +1,5 @@
 import { Box, Typography, Button, Chip, Stack } from "@mui/material"
+import { NavLink } from "react-router-dom"
 
 import { MdOutlineFileDownload, MdOutlineVerified } from "react-icons/md"
 import { BiSend } from "react-icons/bi"
@@ -158,11 +159,14 @@ function Bio () {
                             sx={{ flexWrap: 'wrap'}}
                         >
                             <Button
+                                component= 'a'
+                                href= '/RESUME%20LET.pdf'
+                                download= 'RESUME LET.pdf'
                                 variant= "contained"
                                 startIcon= {<MdOutlineFileDownload />}
                                 sx={{
                                     bgcolor: '#303033',
-                                    color: 'FFFFFE',
+                                    color: '#FFFFFE',
                                     px: 3.5,
                                     py: 1.8,
                                     borderRadius: '12px',
@@ -181,6 +185,8 @@ function Bio () {
                             </Button>
 
                             <Button
+                                component= {NavLink}
+                                to= '/contact'
                                 variant= "contained"
                                 startIcon={<BiSend />}
                                 sx={{
