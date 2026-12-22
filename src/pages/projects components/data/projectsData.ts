@@ -32,7 +32,7 @@ export const projects: Project[] = [
         description: 
             `A computer parts e-commerce web application featuring product browsing,
             shopping cart functionality, and user authentication.`,
-        image: '',
+        image: '/images/pixelparts.png',
         categories: [
             'React & TypeScript',
             'E-Commerce',
@@ -63,7 +63,7 @@ export const projects: Project[] = [
         description: 
             `A responsive movie discovery application that allows users to search, 
             explore, and view detailed information about movies.`,
-        image: '',
+        image: '/images/cinesearch.png',
         categories: [
             'React & TypeScript',
             'API & Auth'

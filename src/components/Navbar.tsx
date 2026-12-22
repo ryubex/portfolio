@@ -53,7 +53,8 @@ function ResponsiveAppBar() {
             zIndex: (theme) => theme.zIndex.appBar
         }}
     >
-        <Container maxWidth='xl'
+        <Container 
+            maxWidth= {false}
             sx={{
                 backgroundcolor: '#FAF9FD',
                 px: { xs: 2, sm: 3, md: 3 }

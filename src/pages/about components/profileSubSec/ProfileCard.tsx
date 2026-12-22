@@ -24,7 +24,7 @@ function ProfileCard() {
             {/* Background Image */}
             <Box
                 component= 'img'
-                src= ''
+                src= '/images/setup.jpg'
                 alt= 'Developer workspace'
                 sx={{
                     position: 'absolute',

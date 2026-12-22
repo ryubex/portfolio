@@ -1,4 +1,3 @@
-//must upload images of projects done and import it here
 
 export interface Project {
     id: number;
@@ -19,7 +18,7 @@ export const projects: Project[] = [
         description: 
             `PC hardware e-commerce store with an interactive cart checkout drawer, 
             dynamic hardware spec filters, item count tracking, and persistent order totals.`,
-        image: "",
+        image: "/images/pixelparts.png",
         tags: ['React', 'Tailwind CSS', 'Cart State', 'FakeStore API'],
         liveDemo: 'https://pixelparts.netlify.app/',
         github: 'https://github.com/ryubex/pixel-parts'
@@ -33,7 +32,7 @@ export const projects: Project[] = [
             `Interactive streaming discovery browser leveraging The Movie Database (TMDb) API. 
             Features live instant autocomplete search, dynamic genre tagging, rating cards, 
             and responsive hero banners.`,
-        image: "",
+        image: "/images/cinesearch.png",
         tags: ["REST API", "React", "TMDb API", "Tailwind CSS"],
         liveDemo: 'pixelparts.netlify.app',
         github: 'https://github.com/ryubex/cinesearch'
