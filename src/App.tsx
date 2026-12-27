@@ -1,15 +1,12 @@
 import NavBar from "./components/Navbar"
-import { Outlet } from "react-router-dom"
+import HeroSection from "./sections/HeroSection"
+
 
 function App() {
   return (
     <>
-
       <NavBar />
-
-      <Outlet />
-        
-
+      <HeroSection />
     </>
   )
 }
