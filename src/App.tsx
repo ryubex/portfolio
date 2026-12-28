@@ -2,7 +2,7 @@ import { Box } from "@mui/material"
 
 import NavBar from "./components/Navbar"
 import HeroSection from "./sections/HeroSection"
-
+import SectionDivider from "./components/SectionDivider"
 
 function App() {
   return (
@@ -20,7 +20,12 @@ function App() {
         }}
       >
         <NavBar />
+
         <HeroSection />
+
+        <SectionDivider />
+
+        
       </Box>
     </Box>  
   )
