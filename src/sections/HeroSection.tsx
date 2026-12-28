@@ -1,126 +1,109 @@
 import { Box, Typography, Button } from '@mui/material'
+import { IoIosArrowRoundForward } from "react-icons/io"
 
 function HeroSection() {
     return (
         <Box
-            component= 'section'
+            component="section"
             sx={{
                 minHeight: {
-                    xs: 'calc(100svh - 64px)',
-                    md: 'calc(100svh - 80px)'
+                    xs: 'auto',
+                    md: '554px'
                 },
                 display: 'flex',
-                alignItems: 'center',
+                flexDirection: 'column',
                 justifyContent: 'center',
+
                 px: {
                     xs: 3,
-                    md: 6
+                    sm: 6,
+                    md: '25%'
                 },
+
                 py: {
                     xs: 8,
-                    md: 6
+                    md: '104px'
                 }
             }}
         >
-            <Box
+            <Typography
+                component="h1"
                 sx={{
-                    width: '100%',
-                    maxWidth: '700px'
+                    fontSize: {
+                        xs: '2.5rem',
+                        sm: '3.5rem',
+                        md: '3.5rem'
+                    },
+                    fontWeight: 750,
+                    lineHeight: 1.05,
+                    letterSpacing: '-0.04em',
+                    color: '#191d27',
+                    mb: 2
                 }}
             >
-                <Typography
-                    component= 'h1'
-                    sx={{
-                        fontSize: {
-                            xs: '2.5rem',
-                            sm: '3.5rem',
-                            md: '3.5rem'
-                        },
-                        fontWeight: 700,
-                        lineHeight: 1.05,
-                        letterSpacing: '-0.04em',
-                        color: '#191d27',
-                        mb: 2
-                    }}
-                >
-                    Hi, I'm CJ.
-                    <Box
-                        component= 'span'
-                        sx={{
-                            display: 'block',
-                            fontWeight: 400,
-                            color: '#596579'
-                        }}
-                    >
-                        I build responsive web apps,
-                        mostly with React.
-                    </Box>
-                </Typography>
-
-                <Typography
-                    sx={{
-                        maxWidth: '530px',
-                        fontSize: '1.05rem',
-                        lineHeight: 1.8,
-                        color: '#191d27',
-                        mb: 3.5
-                    }}
-                >
-                    I'm an aspiring web developer and Computer Engineering
-                    graduate. I like interfaces that are clean and practical to use.
-                </Typography>
-
+                Hi, I'm CJ.
                 <Box
+                    component="span"
                     sx={{
-                        display: 'flex',
-                        alignItems: 'center',
-                        gap: 3
+                        display: 'block',
+                        fontWeight: 400,
+                        color: '#596579'
                     }}
                 >
-                    <Button
-                        href='#work'
-                        sx={{
-                            p: 0,
-                            minWidth: 'auto',
-                            color: '#315bd5',
-                            textTransform: 'none',
-                            fontSize: '1rem',
-                            fontWeight: 500,
-                            textDecoration: 'underline',
-                            textUnderlineOffset: '5px',
-                            '&:hover': {
-                                backgroundColor: 'transparent',
-                                color: '#193fae'
-                            }
-                        }}
-                    >
-                        See my work
-                    </Button>
-
-                    <Button
-                        href='mailto:christopherlet213@gmail.com'
-                        sx={{
-                            p: 0,
-                            minWidth: 'auto',
-                            color: '#315bd5',
-                            textTransform: 'none',
-                            fontSize: '1rem',
-                            fontWeight: 500,
-                            textDecoration: 'underline',
-                            textUnderlineOffset: '5px',
-                            '&:hover': {
-                                backgroundColor: 'transparent',
-                                color: '#193fae'
-                            }
-                        }}
-                    >
-                        Email me
-                    </Button>
+                    I build responsive web apps,
+                    mostly with React.
                 </Box>
+            </Typography>
+
+            <Typography
+                sx={{
+                    maxWidth: '530px',
+                    fontSize: '1.05rem',
+                    lineHeight: 1.8,
+                    color: '#191d27',
+                    mb: 3.5
+                }}
+            >
+                I'm an aspiring web developer and Computer Engineering
+                graduate. I like interfaces that are clean and practical to use.
+            </Typography>
+
+            <Box
+                sx={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: 3
+                }}
+            >
+                <Button href="#work" endIcon= {<IoIosArrowRoundForward />} sx={buttonStyles}>
+                    See my work
+                </Button>
+
+                <Button
+                    href="mailto:christopherlet213@gmail.com"
+                    endIcon= {<IoIosArrowRoundForward />}
+                    sx={buttonStyles}
+                >
+                    Email me
+                </Button>
             </Box>
         </Box>
-        
     )
+}
+
+const buttonStyles = {
+    p: 0,
+    minWidth: 'auto',
+    color: '#315bd5',
+    textTransform: 'none',
+    fontSize: '1rem',
+    fontWeight: 500,
+    textDecoration: 'underline',
+    textUnderlineOffset: '5px',
+    '&:hover': {
+        backgroundColor: 'transparent',
+        color: '#193fae'
+    }
 }
 
 export default HeroSection
