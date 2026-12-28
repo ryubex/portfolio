@@ -11,7 +11,7 @@ function NavBar() {
                 display: 'flex',
                 justifyContent: 'space-between',
                 alignItems: 'center',
-                padding: '16px 5%',
+                padding: '16px 24px',
                 backgroundColor: '#F4F6FB'
             }}
         >

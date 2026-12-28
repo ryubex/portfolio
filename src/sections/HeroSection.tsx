@@ -14,8 +14,7 @@ function HeroSection() {
                 justifyContent: 'center',
                 px: {
                     xs: 3,
-                    sm: 5,
-                    md: 8
+                    md: 6
                 },
                 py: {
                     xs: 8,
