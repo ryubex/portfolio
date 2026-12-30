@@ -1,4 +1,5 @@
-import { Box, Typography } from '@mui/material'
+import { Box, Typography, Button, Collapse } from '@mui/material'
+import { useState } from 'react'
 
 type Project = {
     title: string
@@ -18,6 +19,9 @@ type ProjectCardProps = {
 } 
 
 function ProjectCard({ project }: ProjectCardProps) {
+
+    const [expanded, setExpanded] = useState(false)
+
     return(
         <Box
             sx={{
@@ -120,20 +124,65 @@ function ProjectCard({ project }: ProjectCardProps) {
                             >
                                 { tech.label }
                             </Typography>
+
+                            <Typography
+                                sx={{
+                                    fontSize: '0.9rem',
+                                    fontWeight: 600,
+                                    lineHeight: 1.4
+                                }}
+                            >
+                                { tech.items }
+                            </Typography>
                         </Box>
                     ))}
                 </Box>
 
-                {/* Features */}
-                <Typography
+                {/* Features Toggle */}
+                <Button
+                    onClick= {() => setExpanded(!expanded)}
+                    aria-expanded= {expanded}
+                    disableRipple
                     sx={{
-                        fontSize: '0.95rem',
+                        p: 0,
+                        minWidth: 0,
                         color: '#64748b',
-                        mb: 2
+                        textTransform: 'none',
+                        fontSize: '0.95rem',
+                        fontWeight: 400,
+                        '&:hover': {
+                            backgroundColor: 'transparent'
+                        }
                     }}
                 >
-                    Features +
-                </Typography>
+                    Features {expanded ? '−' : '+'}
+                </Button>
+
+                {/* Expandable Features List */}
+                <Collapse in= { expanded } timeout= { 350 } unmountOnExit>
+                    <Box
+                        component= 'ul'
+                        sx={{
+                            pl: 2.5,
+                            mt: 1,
+                            mb: 2
+                        }}
+                    >
+                        {project.features.map((feature, index) => (
+                            <Box
+                                component= 'li'
+                                key= { index }
+                                sx={{
+                                    fontSize: '0.9rem',
+                                    lineHeight: 1.8,
+                                    color: 'text.secondary'
+                                }}
+                            >
+                                { feature }
+                            </Box>
+                        ))}
+                    </Box>
+                </Collapse>
 
                 {/* Project Links */}
                 <Box
