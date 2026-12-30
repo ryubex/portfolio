@@ -75,16 +75,15 @@ function HeroSection() {
                     gap: 3
                 }}
             >
-                <Button href="#work" endIcon= {<IoIosArrowRoundForward />} sx={buttonStyles}>
-                    See my work
+                <Button href="#work" sx={buttonStyles}>
+                    See my work →
                 </Button>
 
                 <Button
                     href="mailto:christopherlet213@gmail.com"
-                    endIcon= {<IoIosArrowRoundForward />}
                     sx={buttonStyles}
                 >
-                    Email me
+                    Email me →
                 </Button>
             </Box>
         </Box>
