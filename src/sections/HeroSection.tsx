@@ -1,5 +1,4 @@
 import { Box, Typography, Button } from '@mui/material'
-import { IoIosArrowRoundForward } from "react-icons/io"
 
 function HeroSection() {
     return (

@@ -3,7 +3,7 @@ import { Box } from "@mui/material"
 import SectionDivider from "./components/SectionDivider"
 import NavBar from "./components/Navbar"
 import HeroSection from "./sections/HeroSection"
-import ProjectSection from "./sections/ProjectSection"
+import ProjectSection from "./sections/ProjectComponents/ProjectSection"
 
 function App() {
   return (
