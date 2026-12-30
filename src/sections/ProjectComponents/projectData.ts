@@ -19,7 +19,13 @@ const projects = [
                 items: 'Firebase Auth, Netlify'
             }
         ],
-        features: [],
+        features: [
+            'Product browsing with Fake Store API',
+            'Shopping cart',
+            'Firebase sign-in Google OAuth',
+            'User registration',
+            'Responsive interface'
+        ],
         demo: '',
         source: ''
     },
@@ -44,7 +50,13 @@ const projects = [
                 items: 'Tailwind CSS'
             }
         ],
-        features: [],
+        features: [
+            'Movie search',
+            'TMDB REST API details and posters',
+            'Reusable React and TypeScript components',
+            'Loading and error states',
+            'Responsive inteface'
+        ],
         demo: '',
         source: ''
     }
