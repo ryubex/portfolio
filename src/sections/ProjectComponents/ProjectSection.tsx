@@ -10,7 +10,7 @@ function ProjectSection() {
                 display: 'grid',
                 gridTemplateColumns: {
                     xs: '1fr',
-                    md: 'minmax(180px, 0.8fr) minmax(0, 2.2fr)'
+                    md: 'minmax(180px, 0.6fr) minmax(0, 2.4fr)'
                 },
                 columnGap: {
                     xs: 4,
@@ -22,7 +22,7 @@ function ProjectSection() {
                 },
                 px: {
                     xs: 3,
-                    md: 6
+                    md: 4
                 },
                 py: {
                     xs: 8,

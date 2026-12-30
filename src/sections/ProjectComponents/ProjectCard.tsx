@@ -28,7 +28,7 @@ function ProjectCard({ project }: ProjectCardProps) {
                 display: 'grid',
                 gridTemplateColumns: {
                     xs: '1fr',
-                    md: 'minmax(0, 0.9fr) minmax(0, 1.4fr)'
+                    md: 'minmax(0, 1.1fr) minmax(0, 1.4fr)'
                 },
                 gap: {
                     xs: 3,
@@ -41,7 +41,10 @@ function ProjectCard({ project }: ProjectCardProps) {
             <Box
                 sx={{
                     width: '100%',
-                    aspectRatio: '4 / 3',
+                    height: {
+                        xs: 190,
+                        md: 200
+                    },
                     border: '1px solid #d8dee9',
                     overflow: 'hidden',
                     backgroundColor: '#fff'
@@ -165,18 +168,21 @@ function ProjectCard({ project }: ProjectCardProps) {
                         sx={{
                             pl: 2.5,
                             mt: 1,
-                            mb: 2
+                            mb: 2,
+                            color: '#172033',
+                            listStyleType: 'disc',
+                            '& li': {
+                                pl: 0.25,
+                                mb: 0.5,
+                                fontSize: '0.95rem',
+                                lineHeight: 1.5
+                            }
                         }}
                     >
                         {project.features.map((feature, index) => (
                             <Box
                                 component= 'li'
                                 key= { index }
-                                sx={{
-                                    fontSize: '0.9rem',
-                                    lineHeight: 1.8,
-                                    color: 'text.secondary'
-                                }}
                             >
                                 { feature }
                             </Box>
