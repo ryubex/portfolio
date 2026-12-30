@@ -12,7 +12,10 @@ function NavBar() {
                 justifyContent: 'space-between',
                 alignItems: 'center',
                 padding: '16px 24px',
-                backgroundColor: '#F4F6FB'
+                backgroundColor: '#F4F6FB',
+                position: 'sticky',
+                top: 0,
+                zIndex: 1100
             }}
         >
             {/* Logo and Name */}

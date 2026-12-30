@@ -98,7 +98,7 @@ function ProjectCard({ project }: ProjectCardProps) {
                         mb: 2
                     }}
                 >
-                    {project.technologies.map((tech) => (
+                    {project.technologies.map((tech, index) => (
                         <Box
                             key= { tech.label }
                             sx={{
@@ -114,7 +114,7 @@ function ProjectCard({ project }: ProjectCardProps) {
                                     left: 0,
                                     width: 14,
                                     height: 14,
-                                    backgroundColor: '#f5f7fa',
+                                    backgroundColor: index === 1 ? '#315dcc' : '#f5f7fa',
                                     border: '2px solid #315dcc'
                                 }}
                             />
